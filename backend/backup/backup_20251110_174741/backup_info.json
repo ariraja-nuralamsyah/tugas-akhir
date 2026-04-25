@@ -1,0 +1,10 @@
+{
+  "backup_date": "2025-11-10T17:47:41.156411",
+  "database_name": "umkm_finance",
+  "total_documents": 223,
+  "collections": [
+    "users",
+    "transactions",
+    "chat_history"
+  ]
+}

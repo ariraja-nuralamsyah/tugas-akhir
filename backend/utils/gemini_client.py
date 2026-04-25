@@ -1,11 +1,14 @@
 import google.generativeai as genai
+from google.generativeai.types import content_types
 from config import Config
+import json
 
 # Configure Gemini API
 genai.configure(api_key=Config.GEMINI_API_KEY)
 
 # Global model instance
 _model = None
+_model_with_tools = None
 
 def get_model():
     """Get Gemini model instance (singleton)"""
@@ -13,13 +16,34 @@ def get_model():
     
     if _model is None:
         try:
-            _model = genai.GenerativeModel('gemini-pro')
+            _model = genai.GenerativeModel('gemini-2.5-flash')
             print("✓ Gemini model initialized")
         except Exception as e:
             print(f"✗ Failed to initialize Gemini model: {e}")
             raise
     
     return _model
+
+def get_model_with_tools(tools):
+    """
+    Get Gemini model instance with function calling tools
+    
+    Args:
+        tools: List of tool definitions
+    
+    Returns:
+        GenerativeModel: Model instance with tools
+    """
+    try:
+        model = genai.GenerativeModel(
+            'gemini-2.5-flash',
+            tools=tools
+        )
+        print(f"✓ Gemini model with {len(tools)} tools initialized")
+        return model
+    except Exception as e:
+        print(f"✗ Failed to initialize Gemini model with tools: {e}")
+        raise
 
 def test_gemini_connection():
     """Test Gemini API connection"""
@@ -53,6 +77,89 @@ def generate_response(prompt, context=None):
         return response.text
     except Exception as e:
         print(f"✗ Gemini generation error: {e}")
+        return None
+
+def generate_response_with_tools(system_prompt, user_message, tools, tool_executor):
+    """
+    Generate response using Gemini with function calling
+    
+    Args:
+        system_prompt (str): System prompt with context
+        user_message (str): User's message
+        tools (list): List of tool definitions
+        tool_executor (callable): Function to execute tool calls
+        
+    Returns:
+        str: Generated response
+    """
+    try:
+        # Get model with tools
+        model = get_model_with_tools(tools)
+        
+        # Start chat with system instruction
+        chat = model.start_chat(history=[])
+        
+        # Send message with system prompt
+        full_message = f"{system_prompt}\n\nUser: {user_message}"
+        response = chat.send_message(full_message)
+        
+        # Check if model wants to call functions
+        max_iterations = 5  # Prevent infinite loops
+        iteration = 0
+        
+        while iteration < max_iterations:
+            # Check if there are function calls
+            if not response.candidates[0].content.parts:
+                break
+            
+            function_calls = []
+            for part in response.candidates[0].content.parts:
+                if hasattr(part, 'function_call') and part.function_call:
+                    function_calls.append(part.function_call)
+            
+            if not function_calls:
+                # No more function calls, return text response
+                break
+            
+            # Execute function calls
+            function_responses = []
+            for function_call in function_calls:
+                function_name = function_call.name
+                function_args = dict(function_call.args)
+                
+                print(f"🔧 Tool call: {function_name}({function_args})")
+                
+                # Execute the tool
+                result = tool_executor(function_name, function_args)
+                
+                # Create function response
+                function_response = genai.protos.FunctionResponse(
+                    name=function_name,
+                    response={"result": result}
+                )
+                function_responses.append(function_response)
+            
+            # Send function responses back to model
+            response = chat.send_message(
+                genai.protos.Content(
+                    parts=[genai.protos.Part(function_response=fr) for fr in function_responses]
+                )
+            )
+            
+            iteration += 1
+        
+        # Extract final text response
+        if response.candidates and response.candidates[0].content.parts:
+            for part in response.candidates[0].content.parts:
+                if hasattr(part, 'text') and part.text:
+                    return part.text
+        
+        return response.text if hasattr(response, 'text') else "Maaf, saya tidak dapat memproses permintaan Anda."
+        
+    except Exception as e:
+        print(f"✗ Gemini generation with tools error: {e}")
+        import traceback
+        traceback.print_exc()
         return None
 
 def analyze_intent(user_message):

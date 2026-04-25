@@ -7,9 +7,30 @@ from config import Config
 app = Flask(__name__)
 app.config.from_object(Config)
 
-# Initialize extensions
-CORS(app, origins=Config.CORS_ORIGINS)
+# Initialize extensions with more permissive CORS settings
+CORS(app, 
+     resources={r"/api/*": {"origins": "*"}},
+     allow_headers=["Content-Type", "Authorization", "Access-Control-Allow-Credentials"],
+     methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+     supports_credentials=True,
+     expose_headers=["Content-Type", "Authorization"])
 jwt = JWTManager(app)
+
+# Initialize Flask-Mail
+from utils.email_sender import mail
+mail.init_app(app)
+
+print("=" * 50)
+print("MAIL CONFIGURATION DEBUG")
+print("=" * 50)
+print(f"MAIL_USERNAME: {app.config.get('MAIL_USERNAME')}")
+print(f"MAIL_PASSWORD: {repr(app.config.get('MAIL_PASSWORD'))}")
+print(f"MAIL_PASSWORD Length: {len(app.config.get('MAIL_PASSWORD', ''))}")
+print(f"MAIL_DEFAULT_SENDER: {app.config.get('MAIL_DEFAULT_SENDER')}")
+print(f"MAIL_SERVER: {app.config.get('MAIL_SERVER')}")
+print(f"MAIL_PORT: {app.config.get('MAIL_PORT')}")
+print(f"MAIL_USE_TLS: {app.config.get('MAIL_USE_TLS')}")
+print("=" * 50)
 
 # Validate configuration
 try:
@@ -87,6 +108,26 @@ def test_gemini():
             'status': 'error',
             'message': f'Gemini API connection failed: {str(e)}'
         }), 500
+
+# Import and register blueprints
+from routes.auth_routes import auth_bp
+from routes.finance_routes import finance_bp
+from routes.chatbot_routes import chatbot_bp
+from routes.report_routes import report_bp
+from routes.merchant_routes import merchant_bp
+from routes.category_routes import category_bp
+from routes.product_routes import product_bp
+from routes.sales_routes import sales_bp
+
+# Register blueprints
+app.register_blueprint(auth_bp)
+app.register_blueprint(finance_bp)
+app.register_blueprint(chatbot_bp)
+app.register_blueprint(report_bp, url_prefix='/api/finance/reports')
+app.register_blueprint(merchant_bp, url_prefix='/api')
+app.register_blueprint(category_bp)
+app.register_blueprint(product_bp)
+app.register_blueprint(sales_bp, url_prefix='/api')
 
 # Error handlers
 @app.errorhandler(404)

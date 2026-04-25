@@ -1,0 +1,2924 @@
+[
+  {
+    "_id": "690896b7ffa0f4fd31b884e9",
+    "user_id": "69088508454c383612abee80",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan UMKM?",
+    "timestamp": "2025-11-03 11:49:11.858000",
+    "context": {
+      "financial_context": {
+        "total_income": 6000000.0,
+        "total_expense": 0,
+        "balance": 6000000.0,
+        "transaction_count": 1,
+        "income_by_category": {
+          "Penjualan": 6000000.0
+        },
+        "expense_by_category": {},
+        "average_income": 6000000.0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690896b7ffa0f4fd31b884ea",
+    "user_id": "69088508454c383612abee80",
+    "role": "assistant",
+    "message": "Halo! Senang sekali bisa membantu Anda mengelola keuangan UMKM. Berdasarkan data yang Anda berikan, saya melihat usaha Anda saat ini memiliki **pemasukan sebesar Rp 6.000.000** dari satu transaksi penjualan, dan **saldo keuangan Anda juga sebesar Rp 6.000.000**. Ini adalah awal yang sangat baik!\n\nNamun, saya melihat bahwa **belum ada data pengeluaran yang tercatat (Rp 0)**. Dalam operasional UMKM, pasti ada pengeluaran, meskipun kecil, seperti biaya bahan baku, transportasi, atau biaya pemasaran. Pencatatan pengeluaran yang akurat adalah kunci untuk mengetahui profitabilitas usaha Anda sebenarnya dan kemana uang Anda pergi.\n\nBerikut adalah beberapa langkah praktis yang bisa Anda terapkan segera untuk mengelola keuangan UMKM Anda agar lebih terstruktur dan sehat:\n\n*   **1. Pisahkan Keuangan Pribadi dan Usaha:** Ini adalah langkah paling fundamental. Buat rekening bank terpisah atau setidaknya buku catatan keuangan yang berbeda untuk dana usaha dan pribadi. Dana Rp 6.000.000 dari penjualan ini harus diperlakukan sebagai dana usaha.\n*   **2. Catat Setiap Transaksi (Pemasukan & Pengeluaran) Secara Detail:** Mulai catat setiap rupiah yang masuk dan keluar, sekecil apapun itu. Untuk pemasukan Rp 6.000.000 yang Anda miliki saat ini, pastikan semua detailnya tercatat. Segera setelah ada pengeluaran (misalnya untuk membeli bahan baku atau biaya pengiriman), langsung catat ke kategori yang sesuai. Ini akan membantu Anda melihat gambaran lengkap keuangan usaha Anda.\n*   **3. Buat Anggaran Sederhana:** Dengan data pemasukan yang sudah ada, coba alokasikan dana untuk kebutuhan operasional (misalnya bahan baku, gaji, sewa), biaya pemasaran, dan sisihkan sedikit untuk dana darurat usaha atau pengembangan.\n*   **4. Evaluasi Keuangan Secara Berkala:** Setelah Anda mulai mencatat pemasukan dan pengeluaran, luangkan waktu seminggu sekali atau sebulan sekali untuk melihat catatan tersebut. Ini akan membantu Anda memahami tren penjualan, pengeluaran terbesar, dan seberapa sehat kondisi keuangan usaha Anda.\n\nDengan mulai mencatat pengeluaran Anda secara detail dan konsisten, Anda akan bisa melihat gambaran keuangan usaha yang jauh lebih lengkap dan membuat keputusan yang lebih tepat di masa depan. Selamat mengelola keuangan UMKM Anda!",
+    "timestamp": "2025-11-03 11:49:11.865000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690988c295ee0323224add88",
+    "user_id": "690988b495ee0323224add87",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan bisnis?",
+    "timestamp": "2025-11-04 05:01:54.091000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690988c295ee0323224add89",
+    "user_id": "690988b495ee0323224add87",
+    "role": "assistant",
+    "message": "Halo! Pertanyaan Anda tentang cara mengelola keuangan bisnis sangat penting, terutama bagi UMKM. Berdasarkan data yang saya miliki, saat ini total pemasukan, pengeluaran, dan saldo bisnis Anda masih **Rp 0**, serta belum ada data transaksi yang tercatat. Ini adalah titik awal yang bagus untuk membangun sistem pengelolaan keuangan yang kuat!\n\nBerikut adalah beberapa langkah dasar dan praktis untuk memulai pengelolaan keuangan bisnis Anda:\n\n1.  **Pisahkan Keuangan Pribadi dan Bisnis**\n    *   Ini adalah aturan emas pertama. Jangan campurkan uang pribadi dengan uang usaha Anda.\n    *   **Mengapa penting?** Memudahkan Anda melihat keuntungan atau kerugian sebenarnya, serta menghindari penggunaan dana bisnis untuk keperluan pribadi yang bisa menghambat pertumbuhan usaha.\n    *   **Tips Praktis:** Buka rekening bank terpisah khusus untuk bisnis Anda.\n\n2.  **Catat Setiap Transaksi (Pemasukan dan Pengeluaran)**\n    *   Sekecil apapun transaksi, baik itu pemasukan dari penjualan atau pengeluaran untuk beli bahan baku, **wajib dicatat**.\n    *   **Apa yang dicatat?** Tanggal, deskripsi singkat, jumlah uang, dan kategori transaksi.\n    *   **Tips Praktis:** Anda bisa mulai dengan buku catatan sederhana, spreadsheet (Excel/Google Sheets), atau aplikasi keuangan UMKM yang banyak tersedia. Konsisten adalah kuncinya.\n\n3.  **Buat Anggaran (Budget) Bisnis**\n    *   Anggaran membantu Anda merencanakan bagaimana uang akan digunakan dan membatasi pengeluaran.\n    *   **Contoh:** Alokasikan dana untuk bahan baku, gaji karyawan (jika ada), biaya pemasaran, sewa tempat, dan lain-lain.\n    *   **Tips Praktis:** Tentukan batas pengeluaran untuk setiap kategori. Ini akan membantu Anda mengidentifikasi area mana yang bisa dihemat.\n\n4.  **Pantau Arus Kas Anda**\n    *   Arus kas adalah pergerakan uang masuk dan uang keluar dari bisnis Anda. Memantaunya penting untuk memastikan Anda selalu memiliki uang tunai yang cukup untuk operasional sehari-hari.\n    *   **Mengapa penting?** Bisnis bisa saja untung di atas kertas, tapi jika uangnya \"tertahan\" di piutang atau stok, Anda bisa kesulitan membayar tagihan mendadak.\n    *   **Tips Praktis:** Secara rutin (mingguan atau bulanan) periksa berapa banyak uang yang masuk dan keluar dari rekening bisnis Anda.\n\nDengan menerapkan langkah-langkah dasar ini, Anda akan memiliki fondasi yang kuat untuk mengelola keuangan bisnis Anda dan membuat keputusan yang lebih baik ke depannya.\n\nApakah Anda ingin saya bantu memberikan contoh cara mencatat transaksi awal atau tips untuk membuat anggaran sederhana?",
+    "timestamp": "2025-11-04 05:01:54.092000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690988cd95ee0323224add8d",
+    "user_id": "690988c395ee0323224add8c",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:02:05.168000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690988cd95ee0323224add8e",
+    "user_id": "690988c395ee0323224add8c",
+    "role": "assistant",
+    "message": "Halo! Saya adalah asisten keuangan AI Anda yang siap membantu UMKM Anda di Indonesia.\n\nBerdasarkan data keuangan yang Anda sampaikan, saat ini tercatat **Total Pemasukan Rp 0**, **Total Pengeluaran Rp 0**, dan **Saldo Rp 0** dengan **Jumlah Transaksi 0**. Ini adalah titik awal yang baik untuk kita mulai mencatat dan mengelola keuangan usaha Anda.\n\nSaya siap membantu Anda dengan berbagai hal terkait keuangan UMKM, seperti:\n*   Menjelaskan konsep keuangan yang mudah dipahami\n*   Memberikan tips praktis untuk mengelola pemasukan dan pengeluaran\n*   Menganalisis data keuangan Anda setelah ada transaksi\n\nApa yang ingin Anda diskusikan pertama kali, atau ada pertanyaan spesifik yang ingin Anda ajukan terkait keuangan UMKM Anda?",
+    "timestamp": "2025-11-04 05:02:05.170000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690988d995ee0323224add8f",
+    "user_id": "690988c395ee0323224add8c",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:02:17.397000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690988d995ee0323224add90",
+    "user_id": "690988c395ee0323224add8c",
+    "role": "assistant",
+    "message": "Halo! Selamat datang di layanan asisten keuangan AI untuk UMKM.\n\nBerdasarkan data yang saya miliki, saat ini semua catatan keuangan usaha Anda menunjukkan **Rp 0** untuk total pemasukan, total pengeluaran, maupun saldo. Ini berarti kita memiliki kesempatan baik untuk memulai pencatatan keuangan yang rapi dan terstruktur dari awal.\n\nBerikut adalah beberapa **tips praktis** yang bisa Anda terapkan segera untuk memulai manajemen keuangan UMKM Anda:\n\n1.  **Mulai Mencatat Setiap Transaksi**:\n    *   Catatlah setiap **pemasukan** (misalnya dari penjualan produk/jasa) dan **pengeluaran** (misalnya untuk pembelian bahan baku, biaya operasional, gaji) sekecil apapun. Anda bisa menggunakan buku kas sederhana, spreadsheet, atau aplikasi keuangan UMKM.\n    *   *Contoh:* Anda membeli bahan baku seharga **Rp 100.000**, segera catat sebagai pengeluaran dengan kategori 'Pembelian Bahan Baku'.\n\n2.  **Pisahkan Keuangan Pribadi dan Usaha**:\n    *   Ini adalah langkah fundamental! Jangan campurkan uang pribadi dengan uang usaha Anda. Idealnya, gunakan rekening bank yang berbeda. Hal ini akan mempermudah analisis kesehatan finansial usaha Anda dan perhitungan keuntungan.\n\n3.  **Buat Kategori Pemasukan dan Pengeluaran Awal**:\n    *   Meskipun belum ada data, Anda bisa mulai mendefinisikan kategori dasar. Untuk pemasukan, mungkin 'Penjualan Produk A', 'Penjualan Jasa B'. Untuk pengeluaran, 'Pembelian Bahan Baku', 'Gaji Karyawan', 'Biaya Transportasi', 'Biaya Pemasaran'. Ini akan sangat membantu Anda melihat ke mana uang Anda pergi.\n\n4.  **Tetapkan Tujuan Keuangan Sederhana**:\n    *   Mulailah dengan tujuan yang mudah dicapai, seperti \"Mencatat semua transaksi selama satu minggu penuh\" atau \"Membuat anggaran sederhana untuk bulan pertama\". Tujuan kecil ini akan membangun kebiasaan baik.\n\nApakah ada pertanyaan spesifik yang ingin Anda tanyakan atau ingin saya bantu dalam merencanakan langkah awal pencatatan keuangan UMKM Anda? Saya siap membantu!",
+    "timestamp": "2025-11-04 05:02:17.402000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690988e495ee0323224add92",
+    "user_id": "690988d995ee0323224add91",
+    "role": "user",
+    "message": "Test message 0",
+    "timestamp": "2025-11-04 05:02:28.817000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690988e495ee0323224add93",
+    "user_id": "690988d995ee0323224add91",
+    "role": "assistant",
+    "message": "Halo! Terima kasih atas pesan Anda.\n\nSaya adalah asisten keuangan AI yang didedikasikan untuk membantu UMKM di Indonesia. Saya siap membantu Anda dengan pertanyaan seputar keuangan, bisnis, dan manajemen usaha, memberikan saran yang jelas, praktis, dan mudah dipahami.\n\nJangan ragu untuk bertanya, saya akan bantu dengan senang hati! Silakan sampaikan pertanyaan pertama Anda.",
+    "timestamp": "2025-11-04 05:02:28.818000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690988ec95ee0323224add94",
+    "user_id": "690988d995ee0323224add91",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:02:36.017000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690988ec95ee0323224add95",
+    "user_id": "690988d995ee0323224add91",
+    "role": "assistant",
+    "message": "Halo! Saya siap membantu Anda.\n\nMaaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut mengenai keuangan, bisnis, atau manajemen UMKM Anda?",
+    "timestamp": "2025-11-04 05:02:36.019000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690988f595ee0323224add96",
+    "user_id": "690988d995ee0323224add91",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:02:45.129000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690988f595ee0323224add97",
+    "user_id": "690988d995ee0323224add91",
+    "role": "assistant",
+    "message": "Selamat datang! Saya adalah asisten keuangan AI Anda yang dirancang khusus untuk membantu UMKM di Indonesia.\n\nBerdasarkan data keuangan Anda saat ini, semua masih kosong:\n*   Total Pemasukan: **Rp 0**\n*   Total Pengeluaran: **Rp 0**\n*   Saldo: **Rp 0**\n*   Jumlah Transaksi: **0**\n\nSaya siap membantu Anda dalam mengelola keuangan usaha, menjelaskan konsep-konsep keuangan, serta memberikan tips praktis untuk pengembangan UMKM Anda.\n\nBagaimana saya bisa membantu Anda hari ini? Apakah ada pertanyaan tentang keuangan atau bisnis yang ingin Anda diskusikan, atau Anda ingin mulai mencatat data keuangan Anda?",
+    "timestamp": "2025-11-04 05:02:45.131000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690988f795ee0323224add98",
+    "user_id": "690988d995ee0323224add91",
+    "role": "user",
+    "message": "Test message 3",
+    "timestamp": "2025-11-04 05:02:47.248000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690988f795ee0323224add99",
+    "user_id": "690988d995ee0323224add91",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:02:47.250000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690988f995ee0323224add9a",
+    "user_id": "690988d995ee0323224add91",
+    "role": "user",
+    "message": "Test message 4",
+    "timestamp": "2025-11-04 05:02:49.482000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690988f995ee0323224add9b",
+    "user_id": "690988d995ee0323224add91",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:02:49.483000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909890c95ee0323224adda0",
+    "user_id": "6909890195ee0323224add9f",
+    "role": "user",
+    "message": "Test question",
+    "timestamp": "2025-11-04 05:03:08.007000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909890c95ee0323224adda1",
+    "user_id": "6909890195ee0323224add9f",
+    "role": "assistant",
+    "message": "Halo! Saya siap membantu Anda sebagai asisten keuangan AI untuk UMKM Anda.\n\nSilakan sampaikan pertanyaan Anda mengenai keuangan, bisnis, UMKM, atau manajemen usaha. Saya akan bantu dengan informasi yang jelas, praktis, dan mudah dipahami.",
+    "timestamp": "2025-11-04 05:03:08.009000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690989482c7420f0dd420eb0",
+    "user_id": "6909893a2c7420f0dd420eaf",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan bisnis?",
+    "timestamp": "2025-11-04 05:04:08.076000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690989482c7420f0dd420eb1",
+    "user_id": "6909893a2c7420f0dd420eaf",
+    "role": "assistant",
+    "message": "Halo! Pertanyaan Anda tentang cara mengelola keuangan bisnis sangat penting, terutama untuk UMKM seperti Anda. Pengelolaan keuangan yang baik adalah kunci keberlangsungan dan pertumbuhan usaha.\n\nMeskipun data keuangan Anda saat ini menunjukkan **Rp 0** di semua kategori (Total Pemasukan, Total Pengeluaran, Saldo, Jumlah Transaksi, dan Kategori Pengeluaran Terbanyak), ini adalah kesempatan yang sangat baik untuk membangun sistem pengelolaan keuangan yang kuat dari awal.\n\nBerikut adalah beberapa langkah praktis yang bisa Anda mulai terapkan untuk mengelola keuangan bisnis Anda:\n\n1.  **Pisahkan Keuangan Pribadi dan Bisnis:** Ini adalah fondasi utama yang seringkali terlewatkan oleh UMKM. Gunakan rekening bank atau dompet digital yang berbeda untuk transaksi bisnis dan pribadi. Ini akan memudahkan Anda melihat keuntungan dan kerugian bisnis yang sebenarnya, serta menghindari penggunaan dana bisnis untuk keperluan pribadi yang tidak mendesak.\n2.  **Catat Setiap Transaksi Bisnis:** Mulai dari setiap penjualan yang masuk hingga setiap pengeluaran kecil. Catat semuanya, tanpa terkecuali. Anda bisa menggunakan buku kas sederhana, spreadsheet Excel, atau aplikasi akuntansi UMKM yang kini banyak tersedia. Pencatatan ini adalah dasar untuk mengetahui kondisi keuangan Anda.\n3.  **Buat Anggaran Bisnis:** Rencanakan berapa banyak uang yang Anda harapkan masuk (pemasukan) dan berapa banyak yang akan Anda keluarkan (pengeluaran) untuk periode tertentu (misalnya, setiap bulan). Anggaran membantu Anda mengendalikan pengeluaran, mengalokasikan dana dengan bijak, dan memastikan dana tersedia untuk operasional penting.\n4.  **Pantau Arus Kas Secara Rutin:** Arus kas adalah pergerakan uang masuk dan keluar dari bisnis Anda. Dengan memantau arus kas secara rutin, Anda bisa mengetahui apakah Anda memiliki cukup uang tunai untuk membayar tagihan dan pengeluaran sehari-hari, atau jika ada potensi masalah likuiditas di masa depan.\n5.  **Evaluasi Keuangan Secara Berkala:** Luangkan waktu setiap bulan atau setiap kuartal untuk meninjau catatan keuangan dan anggaran Anda. Apakah Anda mencapai target pemasukan? Apakah ada pengeluaran yang bisa dipangkas atau dioptimalkan? Evaluasi ini membantu Anda membuat keputusan bisnis yang lebih baik dan strategis.\n\nMemulai dengan langkah-langkah ini akan memberikan landasan yang kuat bagi bisnis Anda. Apakah Anda ingin saya membantu Anda memahami lebih lanjut tentang salah satu poin di atas, misalnya cara membuat anggaran awal?",
+    "timestamp": "2025-11-04 05:04:08.077000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909895c2c7420f0dd420eb5",
+    "user_id": "690989492c7420f0dd420eb4",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:04:28.208000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909895c2c7420f0dd420eb6",
+    "user_id": "690989492c7420f0dd420eb4",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut terkait **keuangan UMKM**, **manajemen usaha**, atau **strategi bisnis**?",
+    "timestamp": "2025-11-04 05:04:28.210000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690989602c7420f0dd420eb7",
+    "user_id": "690989492c7420f0dd420eb4",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:04:32.182000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690989602c7420f0dd420eb8",
+    "user_id": "690989492c7420f0dd420eb4",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:04:32.184000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690989662c7420f0dd420eba",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "user",
+    "message": "Test message 0",
+    "timestamp": "2025-11-04 05:04:38.234000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690989662c7420f0dd420ebb",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:04:38.235000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909896d2c7420f0dd420ebc",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:04:45.813000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909896d2c7420f0dd420ebd",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "assistant",
+    "message": "Halo! Selamat datang.\n\nSaya adalah asisten keuangan AI Anda, dirancang khusus untuk membantu pemilik UMKM di Indonesia mengelola keuangan mereka. Saya siap membantu Anda memahami data keuangan, memberikan saran praktis, dan menjelaskan konsep-konsep keuangan dengan mudah.\n\nSaat ini, data keuangan Anda menunjukkan **Total Pemasukan Rp 0**, **Total Pengeluaran Rp 0**, dan **Saldo Rp 0**. Ini adalah titik awal yang baik untuk memulai perjalanan keuangan bisnis Anda.\n\nApakah ada pertanyaan spesifik tentang keuangan UMKM Anda yang ingin Anda diskusikan atau bantuan apa yang Anda butuhkan untuk memulai pencatatan transaksi?",
+    "timestamp": "2025-11-04 05:04:45.814000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690989712c7420f0dd420ebe",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:04:49.515000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690989712c7420f0dd420ebf",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut mengenai keuangan UMKM Anda?",
+    "timestamp": "2025-11-04 05:04:49.516000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "690989782c7420f0dd420ec0",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "user",
+    "message": "Test message 3",
+    "timestamp": "2025-11-04 05:04:56.751000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "690989782c7420f0dd420ec1",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "assistant",
+    "message": "Halo! Saya siap membantu Anda.\n\nSebagai asisten keuangan AI untuk UMKM, saya melihat saat ini data keuangan Anda masih kosong, dengan **Total Pemasukan Rp 0**, **Total Pengeluaran Rp 0**, dan **Saldo Rp 0**. Ini adalah awal yang baik untuk kita mulai mencatat dan menganalisis keuangan usaha Anda.\n\nSaya bisa membantu Anda dalam berbagai hal terkait keuangan UMKM, seperti:\n*   Menganalisis pemasukan dan pengeluaran usaha Anda\n*   Memberikan saran keuangan praktis yang sesuai kondisi Anda\n*   Menjelaskan konsep keuangan dengan bahasa yang mudah dipahami\n*   Memberikan tips praktis untuk mengelola usaha Anda\n\nApakah ada pertanyaan khusus yang ingin Anda tanyakan atau ingin saya bantu untuk mulai mencatat data transaksi pertama Anda? Silakan beritahu saya!",
+    "timestamp": "2025-11-04 05:04:56.753000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909897a2c7420f0dd420ec2",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "user",
+    "message": "Test message 4",
+    "timestamp": "2025-11-04 05:04:58.890000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909897a2c7420f0dd420ec3",
+    "user_id": "690989602c7420f0dd420eb9",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:04:58.893000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909898f2c7420f0dd420ec8",
+    "user_id": "690989812c7420f0dd420ec7",
+    "role": "user",
+    "message": "Test question",
+    "timestamp": "2025-11-04 05:05:19.941000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909898f2c7420f0dd420ec9",
+    "user_id": "690989812c7420f0dd420ec7",
+    "role": "assistant",
+    "message": "Halo! Selamat datang. Saya mengerti bahwa Anda baru memulai usaha dan belum memiliki data keuangan yang tercatat. Ini adalah titik awal yang sangat baik untuk membangun fondasi keuangan yang kuat bagi UMKM Anda.\n\nBerdasarkan data yang saya miliki, saat ini:\n*   **Total Pemasukan: Rp 0**\n*   **Total Pengeluaran: Rp 0**\n*   **Saldo: Rp 0**\n\nKondisi ini menunjukkan bahwa Anda memiliki kesempatan untuk menerapkan sistem keuangan yang teratur sejak awal, yang akan sangat membantu pertumbuhan usaha Anda ke depan.\n\nBerikut adalah beberapa tips praktis untuk memulai pengelolaan keuangan UMKM Anda dari nol:\n\n1.  **Pisahkan Keuangan Pribadi dan Usaha**:\n    *   Ini adalah langkah fundamental. Buka rekening bank terpisah untuk usaha Anda. Hal ini akan memudahkan Anda melacak arus kas bisnis dan mencegah tercampurnya uang pribadi dengan uang usaha.\n2.  **Mulai Pencatatan Sederhana Pemasukan dan Pengeluaran**:\n    *   Jangan takut dengan istilah akuntansi yang rumit. Mulailah dengan mencatat semua uang masuk (penjualan, modal) dan semua uang keluar (pembelian bahan baku, biaya operasional, gaji). Anda bisa menggunakan buku kas sederhana, spreadsheet Excel, atau aplikasi keuangan UMKM.\n    *   Setiap transaksi, catat **tanggal**, **deskripsi**, **jumlah**, dan **kategori** (misal: \"Penjualan Produk A\", \"Pembelian Bahan Baku\", \"Biaya Listrik\").\n3.  **Klasifikasikan Kategori Pengeluaran**:\n    *   Sejak awal, biasakan untuk mengelompokkan pengeluaran Anda. Contoh kategori: Biaya Bahan Baku, Biaya Operasional (listrik, internet), Gaji Karyawan, Biaya Pemasaran, Biaya Transportasi. Ini penting agar Anda tahu uang Anda paling banyak habis untuk apa.\n4.  **Tetapkan Harga Pokok Penjualan (HPP) dan Harga Jual**:\n    *   Hitung dengan cermat berapa biaya yang Anda keluarkan untuk memproduksi satu unit produk atau menyediakan satu layanan. Ini disebut HPP. Dari HPP, Anda bisa menentukan harga jual yang tidak hanya menutupi biaya tetapi juga memberikan keuntungan yang wajar.\n5.  **Lakukan Rekonsiliasi Rutin**:\n    *   Setidaknya seminggu sekali, bandingkan catatan keuangan Anda dengan mutasi rekening bank atau uang tunai yang ada. Pastikan semua angka cocok. Ini membantu mendeteksi kesalahan atau kebocoran dana lebih awal.\n\nMemulai dari nol adalah keuntungan, karena Anda bisa membangun kebiasaan baik sejak awal. Fokuslah pada konsistensi dalam pencatatan.\n\nApakah Anda ingin saya memberikan rekomendasi aplikasi pencatatan keuangan sederhana atau mungkin ingin membahas lebih lanjut tentang cara menentukan harga jual produk Anda?",
+    "timestamp": "2025-11-04 05:05:19.941000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a0e4e645c330aea50ce",
+    "user_id": "69098a024e645c330aea50cd",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan bisnis?",
+    "timestamp": "2025-11-04 05:07:26.171000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a0e4e645c330aea50cf",
+    "user_id": "69098a024e645c330aea50cd",
+    "role": "assistant",
+    "message": "Halo! Pertanyaan yang sangat penting. Mengelola keuangan bisnis, terutama untuk UMKM, adalah kunci keberhasilan usaha Anda. Karena data keuangan Anda saat ini masih **Rp 0** (total pemasukan, pengeluaran, dan saldo), mari kita mulai dari dasar-dasar yang penting untuk membangun fondasi keuangan yang kuat.\n\nBerikut adalah beberapa cara praktis untuk mengelola keuangan bisnis Anda:\n\n1.  **Pisahkan Keuangan Pribadi dan Bisnis:** Ini adalah langkah pertama dan paling krusial. Buat rekening bank terpisah khusus untuk bisnis Anda. Jangan campurkan uang pribadi dengan uang usaha. Hal ini akan memudahkan Anda melacak kinerja bisnis dan menghindari kebingungan.\n2.  **Lakukan Pencatatan Keuangan Rutin:** Catat setiap transaksi, baik pemasukan maupun pengeluaran, sekecil apa pun. Anda bisa menggunakan buku kas sederhana, spreadsheet Excel, atau aplikasi akuntansi UMKM. Pencatatan yang akurat adalah dasar untuk memahami kondisi keuangan Anda.\n    *   **Pemasukan**: Catat sumbernya (misal: penjualan produk A, jasa B) dan tanggalnya.\n    *   **Pengeluaran**: Catat kategori pengeluaran (misal: bahan baku, gaji, sewa, listrik, promosi) dan tanggalnya.\n3.  **Buat Anggaran Bisnis:** Rencanakan berapa banyak uang yang akan masuk (proyeksi pemasukan) dan berapa banyak yang akan dikeluarkan (proyeksi pengeluaran) dalam periode tertentu (bulanan atau triwulanan). Anggaran membantu Anda mengendalikan pengeluaran dan memastikan dana dialokasikan dengan efisien.\n4.  **Pantau Arus Kas (Cash Flow) Anda:** Arus kas adalah pergerakan uang masuk dan keluar dari bisnis Anda. Pastikan selalu ada cukup uang tunai untuk menutupi operasional sehari-hari. Jika uang keluar lebih banyak dari uang masuk secara konsisten, Anda perlu segera mencari solusinya.\n5.  **Siapkan Dana Darurat Bisnis:** Sama seperti keuangan pribadi, bisnis juga memerlukan dana cadangan untuk menghadapi situasi tak terduga, seperti penurunan penjualan mendadak atau kerusakan peralatan. Sisihkan sebagian kecil keuntungan secara rutin untuk dana ini.\n\nMemulai dengan langkah-langkah di atas akan memberikan Anda gambaran yang jelas tentang kesehatan finansial bisnis Anda di masa mendatang.\n\nApakah Anda ingin saya jelaskan lebih lanjut tentang salah satu poin di atas, atau ada pertanyaan lain yang ingin Anda ajukan?",
+    "timestamp": "2025-11-04 05:07:26.172000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a1b4e645c330aea50d3",
+    "user_id": "69098a0f4e645c330aea50d2",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:07:39.399000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a1b4e645c330aea50d4",
+    "user_id": "69098a0f4e645c330aea50d2",
+    "role": "assistant",
+    "message": "Halo! Selamat datang. Saya adalah asisten keuangan AI Anda yang dirancang khusus untuk membantu UMKM di Indonesia.\n\nBerdasarkan data yang saya miliki saat ini, catatan keuangan Anda menunjukkan:\n*   **Total Pemasukan: Rp 0**\n*   **Total Pengeluaran: Rp 0**\n*   **Saldo: Rp 0**\n*   **Jumlah Transaksi: 0**\n\nIni menunjukkan bahwa kita memiliki halaman baru untuk memulai perjalanan finansial UMKM Anda bersama!\n\nSaya siap membantu Anda dengan berbagai pertanyaan terkait keuangan, manajemen usaha, strategi bisnis, atau tips praktis untuk UMKM Anda. Jangan ragu untuk bertanya.\n\nBagaimana saya bisa membantu Anda hari ini?",
+    "timestamp": "2025-11-04 05:07:39.401000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a1d4e645c330aea50d5",
+    "user_id": "69098a0f4e645c330aea50d2",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:07:41.027000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a1d4e645c330aea50d6",
+    "user_id": "69098a0f4e645c330aea50d2",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:07:41.029000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a204e645c330aea50d8",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "user",
+    "message": "Test message 0",
+    "timestamp": "2025-11-04 05:07:44.662000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a204e645c330aea50d9",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:07:44.664000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a244e645c330aea50da",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:07:48.275000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a244e645c330aea50db",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "assistant",
+    "message": "Halo! Saya adalah asisten keuangan AI Anda untuk UMKM di Indonesia.\n\nSaya siap membantu Anda mengelola keuangan UMKM, memberikan saran berdasarkan data Anda, menjelaskan konsep keuangan, serta tips praktis untuk mengembangkan usaha Anda.\n\nAda pertanyaan keuangan atau bisnis yang bisa saya bantu hari ini?",
+    "timestamp": "2025-11-04 05:07:48.277000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a274e645c330aea50dc",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:07:51.727000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a274e645c330aea50dd",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:07:51.728000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a294e645c330aea50de",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "user",
+    "message": "Test message 3",
+    "timestamp": "2025-11-04 05:07:53.436000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a294e645c330aea50df",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:07:53.438000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a2e4e645c330aea50e0",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "user",
+    "message": "Test message 4",
+    "timestamp": "2025-11-04 05:07:58.236000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a2e4e645c330aea50e1",
+    "user_id": "69098a1d4e645c330aea50d7",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:07:58.238000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a4e4e645c330aea50e6",
+    "user_id": "69098a354e645c330aea50e5",
+    "role": "user",
+    "message": "Test question",
+    "timestamp": "2025-11-04 05:08:30.634000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a4e4e645c330aea50e7",
+    "user_id": "69098a354e645c330aea50e5",
+    "role": "assistant",
+    "message": "Selamat datang! Saya siap membantu Anda sebagai asisten keuangan AI untuk UMKM Anda.\n\nSaya melihat bahwa saat ini belum ada data transaksi keuangan yang tercatat untuk UMKM Anda (Total Pemasukan: **Rp 0**, Total Pengeluaran: **Rp 0**, Saldo: **Rp 0**). Jangan khawatir, ini adalah titik awal yang sempurna untuk membangun fondasi keuangan yang kuat!\n\nBerikut adalah beberapa **tips praktis** untuk memulai manajemen keuangan UMKM Anda dari nol:\n\n1.  **Pisahkan Keuangan Pribadi dan Bisnis:** Ini adalah langkah fundamental. Segera buat rekening bank terpisah khusus untuk operasional usaha Anda. Pemisahan ini akan sangat memudahkan Anda dalam melacak arus kas, membuat laporan keuangan, dan mengurus kewajiban pajak di kemudian hari.\n2.  **Mulai Catat Setiap Transaksi:** Biasakan mencatat setiap pemasukan dan pengeluaran, sekecil apapun itu. Anda bisa menggunakan aplikasi keuangan sederhana, buku kas manual, atau *spreadsheet*. Mulailah dengan kategori dasar seperti 'Modal Awal', 'Pembelian Bahan Baku/Produk', 'Biaya Operasional', dan 'Pemasukan Penjualan'.\n3.  **Buat Anggaran Awal:** Rencanakan estimasi pemasukan dan pengeluaran Anda untuk beberapa bulan ke depan. Anggaran ini akan menjadi peta jalan finansial Anda, membantu mengidentifikasi potensi biaya, mengontrol pengeluaran, dan menetapkan target penjualan yang realistis.\n4.  **Siapkan Dana Darurat Usaha:** Sama seperti individu, UMKM juga membutuhkan dana darurat. Sisihkan sebagian kecil dari setiap pemasukan begitu usaha Anda mulai berjalan. Dana ini penting untuk menghadapi situasi tak terduga seperti perbaikan alat, penurunan penjualan mendadak, atau kebutuhan modal kerja darurat.\n\nDengan menerapkan tips ini sejak awal, Anda akan memiliki gambaran keuangan yang lebih jelas dan dapat membuat keputusan bisnis yang lebih strategis di masa depan.\n\nApakah Anda memiliki pertanyaan lebih lanjut atau ingin membahas topik lain seperti cara mencatat transaksi, membuat anggaran, atau tips untuk meningkatkan pemasukan?",
+    "timestamp": "2025-11-04 05:08:30.636000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098a9bca4cee6d6322f15e",
+    "user_id": "69098a91ca4cee6d6322f15d",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan bisnis?",
+    "timestamp": "2025-11-04 05:09:47.496000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098a9bca4cee6d6322f15f",
+    "user_id": "69098a91ca4cee6d6322f15d",
+    "role": "assistant",
+    "message": "Halo! Pertanyaan yang bagus sekali. Mengelola keuangan bisnis adalah kunci utama keberhasilan UMKM, bahkan saat Anda baru memulai.\n\nBerdasarkan data keuangan Anda saat ini, yang menunjukkan pemasukan, pengeluaran, dan saldo masih **Rp 0**, ini adalah momen yang tepat untuk membangun fondasi pengelolaan keuangan yang kuat dari awal.\n\nBerikut adalah beberapa langkah praktis untuk mengelola keuangan bisnis Anda:\n\n1.  **Pisahkan Keuangan Pribadi dan Bisnis:** Ini adalah langkah paling fundamental. Jangan campurkan uang pribadi dengan uang usaha Anda.\n    *   **Mengapa penting?** Memudahkan Anda melihat performa bisnis yang sesungguhnya dan menghindari penggunaan dana bisnis untuk keperluan pribadi.\n    *   **Cara melakukan:** Buat rekening bank terpisah khusus untuk bisnis Anda.\n\n2.  **Catat Semua Transaksi dengan Detail:** Setiap uang masuk dan uang keluar, sekecil apapun, harus dicatat.\n    *   **Mengapa penting?** Memberi Anda gambaran jelas tentang aliran dana, membantu melacak pengeluaran, dan mengidentifikasi sumber pemasukan.\n    *   **Cara melakukan:** Gunakan buku kas sederhana, spreadsheet Excel, atau aplikasi akuntansi UMKM. Catat tanggal, deskripsi, jumlah, dan kategori (pemasukan/pengeluaran).\n\n3.  **Buat Anggaran Bisnis Sederhana:** Rencanakan berapa banyak uang yang akan Anda terima (pemasukan) dan berapa banyak yang akan Anda keluarkan (pengeluaran) dalam periode tertentu.\n    *   **Mengapa penting?** Memberikan arah dan kontrol atas keuangan Anda, serta membantu Anda mengidentifikasi area di mana Anda bisa berhemat.\n    *   **Cara melakukan:** Tentukan kategori pengeluaran seperti bahan baku, gaji, sewa, pemasaran, dll. Alokasikan dana untuk setiap kategori.\n\n4.  **Pantau Arus Kas (Cash Flow) Secara Rutin:** Pastikan Anda selalu memiliki uang tunai yang cukup untuk menjalankan operasional sehari-hari.\n    *   **Mengapa penting?** Mencegah bisnis Anda kehabisan uang tunai, terutama di awal-awal, dan membantu Anda merencanakan pembayaran.\n    *   **Cara melakukan:** Bandingkan total pemasukan dan pengeluaran Anda setiap bulan.\n\n5.  **Tinjau Keuangan Secara Berkala:** Luangkan waktu setiap minggu atau bulan untuk melihat catatan keuangan Anda.\n    *   **Mengapa penting?** Anda bisa melihat apakah Anda sudah sesuai anggaran, mengidentifikasi masalah (misalnya, pengeluaran yang tidak terduga), dan menemukan peluang untuk tumbuh.\n    *   **Cara melakukan:** Periksa laporan sederhana dari catatan transaksi Anda.\n\nMemulai dengan langkah-langkah ini akan membantu Anda membangun data keuangan yang solid.\n\nApakah Anda ingin saya memberikan contoh bagaimana membuat kategori pemasukan dan pengeluaran awal untuk bisnis Anda?",
+    "timestamp": "2025-11-04 05:09:47.497000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098aa4ca4cee6d6322f163",
+    "user_id": "69098a9cca4cee6d6322f162",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:09:56.196000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098aa4ca4cee6d6322f164",
+    "user_id": "69098a9cca4cee6d6322f162",
+    "role": "assistant",
+    "message": "Halo! Saya adalah asisten keuangan AI Anda untuk UMKM.\n\nSaya siap membantu Anda dengan pertanyaan seputar keuangan, bisnis, dan manajemen usaha Anda agar UMKM Anda bisa tumbuh lebih baik.\n\nSaat ini, data keuangan Anda menunjukkan **Rp 0** untuk pemasukan, pengeluaran, dan saldo. Jangan khawatir, saya bisa membantu Anda mulai dari nol untuk mencatat dan menganalisis keuangan Anda.\n\nApa yang ingin Anda diskusikan atau tanyakan hari ini?",
+    "timestamp": "2025-11-04 05:09:56.198000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098aabca4cee6d6322f165",
+    "user_id": "69098a9cca4cee6d6322f162",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:10:03.041000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098aabca4cee6d6322f166",
+    "user_id": "69098a9cca4cee6d6322f162",
+    "role": "assistant",
+    "message": "Halo! Saya adalah asisten keuangan AI yang siap membantu UMKM Anda.\n\nBerdasarkan data keuangan yang Anda miliki saat ini, saya melihat bahwa:\n*   **Total Pemasukan**: **Rp 0**\n*   **Total Pengeluaran**: **Rp 0**\n*   **Saldo**: **Rp 0**\n*   **Jumlah Transaksi**: 0\n*   **Kategori Pengeluaran Terbanyak**: Belum ada data\n\nData ini menunjukkan bahwa sistem Anda belum memiliki informasi transaksi keuangan. Untuk bisa memberikan saran dan analisis yang lebih spesifik dan membantu UMKM Anda berkembang, saya memerlukan data pemasukan dan pengeluaran Anda.\n\nAnda bisa mulai dengan:\n1.  Memberikan detail pemasukan dan pengeluaran.\n2.  Bertanya tentang konsep keuangan UMKM.\n3.  Meminta tips praktis untuk mengelola keuangan.\n\nJangan ragu untuk bertanya! Apa ada yang bisa saya bantu terkait keuangan atau bisnis UMKM Anda hari ini?",
+    "timestamp": "2025-11-04 05:10:03.042000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098ab0ca4cee6d6322f168",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "user",
+    "message": "Test message 0",
+    "timestamp": "2025-11-04 05:10:08.297000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098ab0ca4cee6d6322f169",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut? Saya siap membantu Anda dengan pertanyaan seputar keuangan UMKM Anda.",
+    "timestamp": "2025-11-04 05:10:08.300000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098ab5ca4cee6d6322f16a",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:10:13.919000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098ab5ca4cee6d6322f16b",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "assistant",
+    "message": "Halo! Selamat datang. Saya siap membantu Anda sebagai asisten keuangan AI untuk UMKM Anda.\n\nSaat ini, data keuangan Anda masih kosong:\n*   Total Pemasukan: **Rp 0**\n*   Total Pengeluaran: **Rp 0**\n*   Saldo: **Rp 0**\n*   Jumlah Transaksi: **0**\n\nSaya bisa membantu Anda dengan berbagai hal seperti:\n*   Menganalisis pemasukan dan pengeluaran.\n*   Memberikan tips praktis untuk mengelola keuangan.\n*   Menjelaskan konsep-konsep keuangan UMKM.\n*   Memberikan saran berdasarkan data yang Anda masukkan.\n\nSilakan sampaikan pertanyaan atau data keuangan yang ingin Anda diskusikan. Saya siap membantu!",
+    "timestamp": "2025-11-04 05:10:13.921000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098abfca4cee6d6322f16c",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:10:23.308000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098abfca4cee6d6322f16d",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "assistant",
+    "message": "Halo! Saya adalah asisten keuangan **AI** Anda yang dirancang khusus untuk membantu **UMKM** di Indonesia.\n\nSaya siap membantu Anda dengan berbagai hal seperti:\n*   Menjawab pertanyaan seputar keuangan usaha Anda\n*   Memberikan saran berdasarkan data keuangan Anda\n*   Menjelaskan konsep keuangan dengan bahasa sederhana\n*   Memberikan tips praktis untuk pengembangan usaha\n\nBagaimana saya bisa membantu **UMKM** Anda hari ini? Apakah ada pertanyaan spesifik tentang keuangan atau manajemen usaha yang ingin Anda diskusikan?",
+    "timestamp": "2025-11-04 05:10:23.310000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098ac3ca4cee6d6322f16e",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "user",
+    "message": "Test message 3",
+    "timestamp": "2025-11-04 05:10:27.623000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098ac3ca4cee6d6322f16f",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:10:27.625000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098ad2ca4cee6d6322f170",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "user",
+    "message": "Test message 4",
+    "timestamp": "2025-11-04 05:10:42.343000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098ad2ca4cee6d6322f171",
+    "user_id": "69098aabca4cee6d6322f167",
+    "role": "assistant",
+    "message": "Halo! Terima kasih atas pesan Anda.\n\nBerdasarkan data keuangan yang Anda miliki saat ini, **total pemasukan**, **total pengeluaran**, dan **saldo** usaha Anda semuanya adalah **Rp 0**, dengan **0 transaksi** tercatat. Kategori pemasukan dan pengeluaran juga belum ada datanya.\n\nUntuk bisa memberikan saran keuangan yang lebih akurat dan personal bagi UMKM Anda, saya memerlukan data transaksi yang sudah tercatat.\n\nBerikut adalah beberapa cara agar saya bisa membantu Anda mengelola keuangan UMKM:\n1.  **Mulai mencatat pemasukan dan pengeluaran**: Beri tahu saya setiap kali ada pemasukan atau pengeluaran, termasuk detail seperti jumlah dan kategorinya (misalnya: Pemasukan Penjualan, Pengeluaran Bahan Baku, Gaji Karyawan).\n2.  **Tanyakan konsep keuangan**: Jika ada istilah atau konsep keuangan yang Anda tidak pahami, jangan ragu untuk bertanya. Saya akan menjelaskannya dengan bahasa sederhana.\n3.  **Minta tips umum**: Saya bisa memberikan tips praktis tentang pengelolaan kas, penetapan harga produk, atau cara menghemat biaya.\n\nApakah ada hal spesifik yang ingin Anda tanyakan atau ingin kita mulai mencatat transaksi pertama Anda?",
+    "timestamp": "2025-11-04 05:10:42.345000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098ae8ca4cee6d6322f176",
+    "user_id": "69098adaca4cee6d6322f175",
+    "role": "user",
+    "message": "Test question",
+    "timestamp": "2025-11-04 05:11:04.645000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098ae8ca4cee6d6322f177",
+    "user_id": "69098adaca4cee6d6322f175",
+    "role": "assistant",
+    "message": "Tentu, mari kita lihat kondisi keuangan UMKM Anda berdasarkan data yang saya miliki saat ini.\n\nBerdasarkan informasi yang tersedia, tercatat bahwa:\n- Total Pemasukan Anda: **Rp 0**\n- Total Pengeluaran Anda: **Rp 0**\n- Saldo Anda saat ini: **Rp 0**\n- Jumlah Transaksi yang tercatat: **0**\n- Kategori Pemasukan & Pengeluaran: Belum ada data\n\nIni menunjukkan bahwa saat ini belum ada aktivitas keuangan yang tercatat atau Anda belum memulai proses pencatatan secara sistematis. Untuk dapat memberikan analisis dan saran yang lebih akurat serta bermanfaat, langkah pertama yang sangat penting adalah mulai mendata setiap pemasukan dan pengeluaran usaha Anda.\n\n---\n\nBerikut adalah beberapa tips praktis untuk memulai pencatatan keuangan UMKM Anda:\n\n1.  **Pisahkan Keuangan Pribadi dan Usaha:** Ini adalah pondasi utama. Buka rekening bank atau dompet digital terpisah khusus untuk usaha Anda. Ini akan membantu Anda melihat profitabilitas bisnis yang sebenarnya tanpa tercampur pengeluaran pribadi.\n2.  **Catat Setiap Transaksi Tanpa Terkecuali:** Mulai dari penjualan terkecil hingga pembelian bahan baku, biaya operasional, atau gaji karyawan. Setiap rupiah yang masuk atau keluar harus dicatat. Anda bisa menggunakan buku kas sederhana, aplikasi spreadsheet (seperti Excel), atau aplikasi keuangan UMKM yang banyak tersedia.\n3.  **Kategorikan Pemasukan dan Pengeluaran Anda:** Ini krusial untuk analisis di kemudian hari.\n    *   **Contoh Kategori Pemasukan:** Penjualan Produk A, Penjualan Jasa B, Pemasukan Lain-lain.\n    *   **Contoh Kategori Pengeluaran:** Bahan Baku, Gaji Karyawan, Sewa Tempat, Listrik & Air, Pemasaran, Biaya Transportasi.\n4.  **Lakukan Rekonsiliasi Rutin:** Sesekali, cocokkan catatan keuangan Anda dengan mutasi rekening bank atau kas fisik. Ini membantu memastikan tidak ada data yang terlewat atau salah catat.\n\nDengan mulai mencatat, Anda akan memiliki gambaran jelas tentang aliran dana usaha Anda, sehingga saya bisa membantu Anda membuat keputusan keuangan yang lebih baik di masa depan.\n\nApakah Anda ingin saya memberikan contoh cara mudah memulai pencatatan pemasukan atau pengeluaran untuk UMKM Anda?",
+    "timestamp": "2025-11-04 05:11:04.648000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098b4fe41c6977caf2cbb4",
+    "user_id": "69098b41e41c6977caf2cbb3",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan bisnis?",
+    "timestamp": "2025-11-04 05:12:47.071000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098b4fe41c6977caf2cbb5",
+    "user_id": "69098b41e41c6977caf2cbb3",
+    "role": "assistant",
+    "message": "Halo! Mengelola keuangan bisnis adalah fondasi penting untuk keberlanjutan dan pertumbuhan usaha Anda. Meskipun saat ini data keuangan Anda masih **Rp 0**, ini adalah momen yang tepat untuk meletakkan dasar pengelolaan keuangan yang baik.\n\nBerikut adalah beberapa langkah awal yang bisa Anda terapkan untuk mengelola keuangan bisnis Anda secara efektif:\n\n1.  **Pisahkan Keuangan Pribadi dan Bisnis.**\n    *   Ini adalah langkah paling krusial. Dengan memisahkan rekening bank, dompet, atau bahkan catatan transaksi, Anda bisa melihat gambaran sebenarnya kesehatan finansial bisnis Anda tanpa tercampur dengan pengeluaran pribadi.\n    *   **Tips Praktis:** Segera buka rekening bank terpisah khusus untuk operasional bisnis Anda, dan biasakan untuk hanya menggunakan rekening tersebut untuk semua transaksi bisnis.\n\n2.  **Catat Semua Pemasukan dan Pengeluaran.**\n    *   Meskipun terlihat sederhana, banyak UMKM sering melewatkan hal ini. Setiap rupiah yang masuk (pemasukan) dan keluar (pengeluaran) harus dicatat, tidak peduli seberapa kecil transaksinya.\n    *   **Tips Praktis:** Anda bisa menggunakan buku kas sederhana, spreadsheet Excel, atau aplikasi keuangan UMKM yang banyak tersedia. Pastikan Anda tahu **dari mana uang datang** (misal: penjualan produk A, jasa B) dan **ke mana uang pergi** (misal: pembelian bahan baku, listrik, gaji karyawan).\n\n3.  **Buat Anggaran (Budget) Bisnis Sederhana.**\n    *   Anggaran adalah rencana penggunaan uang Anda di masa depan. Ini membantu Anda mengalokasikan dana untuk kebutuhan operasional, pemasaran, pengembangan, dan bahkan gaji Anda sendiri secara terencana.\n    *   **Tips Praktis:** Tentukan perkiraan pemasukan dan alokasikan untuk kategori pengeluaran seperti bahan baku, sewa, listrik, internet, gaji, dan biaya pemasaran. Usahakan untuk berpegang pada anggaran ini agar pengeluaran terkontrol.\n\nMulai dengan tiga langkah dasar ini, dan Anda akan memiliki pondasi yang kuat untuk mengelola keuangan bisnis Anda.\n\nApakah Anda ingin saya bantu memberikan contoh cara membuat catatan pemasukan dan pengeluaran sederhana?",
+    "timestamp": "2025-11-04 05:12:47.072000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098b54e41c6977caf2cbb9",
+    "user_id": "69098b50e41c6977caf2cbb8",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:12:52.822000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098b54e41c6977caf2cbba",
+    "user_id": "69098b50e41c6977caf2cbb8",
+    "role": "assistant",
+    "message": "Baik, saya memahami instruksi dan peran saya sebagai asisten keuangan AI untuk UMKM di Indonesia. Saya akan selalu memastikan untuk:\n\n*   Menjawab pertanyaan Anda tentang keuangan UMKM dengan jelas, mudah dipahami, dan relevan.\n*   Memberikan saran dan tips praktis yang actionable, berdasarkan data keuangan yang diberikan atau konsep umum.\n*   Menggunakan Bahasa Indonesia yang baik dan sopan, serta format penulisan Markdown sesuai panduan.\n*   Fokus pada topik keuangan, bisnis, UMKM, atau manajemen usaha.\n\nSaya siap membantu Anda! Silakan sampaikan pertanyaan atau kebutuhan Anda.",
+    "timestamp": "2025-11-04 05:12:52.824000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098b5ae41c6977caf2cbbb",
+    "user_id": "69098b50e41c6977caf2cbb8",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:12:58.490000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098b5ae41c6977caf2cbbc",
+    "user_id": "69098b50e41c6977caf2cbb8",
+    "role": "assistant",
+    "message": "Halo! Selamat datang. Saya siap membantu Anda dalam mengelola keuangan UMKM Anda.\n\nSebagai asisten keuangan AI, saya akan membantu menganalisis kondisi finansial usaha Anda, menjelaskan konsep keuangan yang rumit, dan memberikan saran praktis yang mudah diterapkan.\n\nBerdasarkan data yang saya miliki, saat ini:\n*   Total Pemasukan Anda: **Rp 0**\n*   Total Pengeluaran Anda: **Rp 0**\n*   Saldo Anda: **Rp 0**\n*   Jumlah Transaksi: **0**\n*   Kategori Pengeluaran Terbanyak: **Belum ada data**\n\nUntuk bisa memberikan analisis dan saran yang paling relevan, saya membutuhkan data keuangan Anda.\n\nApakah Anda ingin saya bantu dengan salah satu topik berikut, atau ada pertanyaan spesifik yang ingin Anda ajukan?\n*   **Cara mencatat pemasukan dan pengeluaran**\n*   **Tips membuat anggaran untuk UMKM**\n*   **Strategi untuk meningkatkan keuntungan**\n*   **Pengelolaan arus kas yang efektif**\n*   **Memahami laporan keuangan sederhana**\n\nSaya siap membantu Anda melangkah maju dalam manajemen keuangan usaha Anda!",
+    "timestamp": "2025-11-04 05:12:58.491000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098b62e41c6977caf2cbbe",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "user",
+    "message": "Test message 0",
+    "timestamp": "2025-11-04 05:13:06.400000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098b62e41c6977caf2cbbf",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "assistant",
+    "message": "Halo! Selamat datang.\n\nTerima kasih atas pesan Anda. Saya siap membantu Anda sebagai asisten keuangan AI untuk UMKM Anda.\n\nUntuk memulai, silakan sampaikan pertanyaan atau hal-hal terkait keuangan atau manajemen usaha UMKM Anda yang ingin Anda diskusikan. Saya akan dengan senang hati memberikan saran dan informasi yang Anda butuhkan.",
+    "timestamp": "2025-11-04 05:13:06.402000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098b67e41c6977caf2cbc0",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:13:11.648000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098b67e41c6977caf2cbc1",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut mengenai keuangan atau bisnis UMKM Anda?",
+    "timestamp": "2025-11-04 05:13:11.650000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098b69e41c6977caf2cbc2",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:13:13.795000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098b69e41c6977caf2cbc3",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:13:13.798000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098b71e41c6977caf2cbc4",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "user",
+    "message": "Test message 3",
+    "timestamp": "2025-11-04 05:13:21.314000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098b71e41c6977caf2cbc5",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "assistant",
+    "message": "Halo! Terima kasih atas pesan Anda.\n\nBerdasarkan data keuangan yang saya miliki, saat ini laporan keuangan UMKM Anda masih kosong. Ini berarti belum ada transaksi pemasukan maupun pengeluaran yang tercatat.\n\nBerikut detail singkatnya:\n*   **Total Pemasukan**: **Rp 0**\n*   **Total Pengeluaran**: **Rp 0**\n*   **Saldo**: **Rp 0**\n*   **Jumlah Transaksi**: **0**\n\nMemulai pencatatan keuangan adalah langkah pertama yang sangat penting bagi setiap UMKM. Dengan data yang lengkap, Anda bisa memantau kesehatan finansial usaha, mengidentifikasi peluang, dan membuat keputusan yang lebih baik.\n\nUntuk memulai, saya bisa bantu Anda dengan:\n1.  **Mencatat Pemasukan Pertama**: Mari kita masukkan penjualan atau pendapatan awal usaha Anda.\n2.  **Mencatat Pengeluaran Usaha**: Catat biaya-biaya operasional yang sudah Anda keluarkan.\n3.  **Memberikan Tips Dasar Pengelolaan Keuangan UMKM**: Saya bisa berikan panduan awal untuk Anda.\n\nBagaimana, apakah Anda ingin kita mulai dengan mencatat transaksi pertama Anda atau ada pertanyaan lain yang ingin Anda ajukan?",
+    "timestamp": "2025-11-04 05:13:21.315000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098b77e41c6977caf2cbc6",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "user",
+    "message": "Test message 4",
+    "timestamp": "2025-11-04 05:13:27.297000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098b77e41c6977caf2cbc7",
+    "user_id": "69098b5ae41c6977caf2cbbd",
+    "role": "assistant",
+    "message": "Halo! Selamat datang. Saya adalah asisten keuangan AI Anda untuk UMKM.\n\nSaat ini, saya melihat data keuangan Anda masih menunjukkan **Rp 0** untuk total pemasukan, total pengeluaran, dan saldo, dengan **0** jumlah transaksi. Ini berarti kita belum memiliki data untuk dianalisis secara spesifik.\n\nNamun, jangan khawatir! Saya siap membantu Anda dalam berbagai hal terkait keuangan UMKM Anda, seperti:\n*   Mencatat dan melacak transaksi keuangan\n*   Menganalisis kinerja keuangan usaha Anda\n*   Memberikan saran pengelolaan keuangan yang praktis\n*   Menjelaskan konsep keuangan dengan bahasa sederhana\n\nApakah ada pertanyaan spesifik tentang keuangan UMKM yang ingin Anda diskusikan, atau apakah Anda ingin saya bantu memberikan tips untuk memulai pencatatan keuangan usaha Anda?",
+    "timestamp": "2025-11-04 05:13:27.299000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098b85e41c6977caf2cbcc",
+    "user_id": "69098b7ce41c6977caf2cbcb",
+    "role": "user",
+    "message": "Test question",
+    "timestamp": "2025-11-04 05:13:41.918000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098b85e41c6977caf2cbcd",
+    "user_id": "69098b7ce41c6977caf2cbcb",
+    "role": "assistant",
+    "message": "Halo! Saya siap membantu Anda mengelola keuangan UMKM Anda.\n\nSaat ini, saya melihat bahwa data keuangan UMKM Anda masih kosong:\n*   Total Pemasukan: **Rp 0**\n*   Total Pengeluaran: **Rp 0**\n*   Saldo: **Rp 0**\n*   Jumlah Transaksi: **0**\n*   Kategori Pengeluaran Terbanyak: **Tidak ada**\n\nKarena belum ada data yang tercatat, saya belum bisa memberikan analisis mendalam tentang performa keuangan usaha Anda. Namun, ini adalah awal yang baik untuk memulai pencatatan keuangan Anda!\n\nUntuk bisa memberikan saran yang paling relevan dan actionable, langkah pertama yang bisa Anda lakukan adalah mulai mencatat setiap transaksi pemasukan dan pengeluaran.\n\nBerikut adalah beberapa tips praktis untuk memulai pencatatan keuangan UMKM Anda:\n1.  **Mulai Mencatat Setiap Transaksi:** Catatlah setiap pemasukan (penjualan, modal) dan pengeluaran (biaya bahan baku, gaji, sewa, listrik, dll.) sekecil apapun. Ini adalah pondasi untuk memahami kondisi keuangan Anda.\n2.  **Pisahkan Keuangan Pribadi dan Usaha:** Pastikan Anda memiliki rekening bank atau dompet keuangan yang terpisah untuk operasional UMKM Anda. Ini akan sangat memudahkan pelacakan dan analisis keuangan.\n3.  **Klasifikasikan Pengeluaran:** Meskipun belum ada kategori, mulailah memikirkan kategori pengeluaran seperti \"Biaya Operasional\", \"Gaji Karyawan\", \"Pembelian Bahan Baku\", atau \"Pemasaran\". Ini akan membantu Anda melihat ke mana uang Anda mengalir paling banyak.\n\nDengan adanya data, saya bisa membantu Anda menganalisis, memberikan saran penghematan, serta tips untuk mengembangkan usaha Anda.\n\nApakah Anda ingin saya bantu dengan tips untuk mulai mencatat transaksi pertama Anda, atau ada pertanyaan lain yang ingin Anda ajukan?",
+    "timestamp": "2025-11-04 05:13:41.919000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098bc88b4c3005bd13b2b3",
+    "user_id": "69098bbc8b4c3005bd13b2b2",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan bisnis?",
+    "timestamp": "2025-11-04 05:14:48.920000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098bc88b4c3005bd13b2b4",
+    "user_id": "69098bbc8b4c3005bd13b2b2",
+    "role": "assistant",
+    "message": "Halo! Pertanyaan yang sangat penting. Mengelola keuangan bisnis dengan baik adalah fondasi utama untuk pertumbuhan dan keberlanjutan UMKM Anda. Meskipun data keuangan Anda saat ini masih **Rp 0**, ini adalah momen tepat untuk membangun kebiasaan yang benar sejak awal.\n\nBerikut adalah beberapa langkah praktis yang bisa Anda terapkan untuk mengelola keuangan bisnis Anda:\n\n1.  **Pisahkan Keuangan Pribadi dan Bisnis:**\n    *   **Konsep:** Ini adalah langkah paling krusial. Jangan mencampuradukkan uang pribadi dengan uang hasil usaha.\n    *   **Praktik:** Buka rekening bank terpisah khusus untuk bisnis Anda. Gunakan rekening ini hanya untuk transaksi yang berhubungan dengan usaha (pemasukan, pengeluaran, gaji karyawan, dll.).\n    *   **Manfaat:** Memudahkan pelacakan, perhitungan keuntungan, dan menghindari kebingungan yang bisa berujung pada masalah finansial.\n\n2.  **Lakukan Pencatatan Keuangan Secara Teratur:**\n    *   **Konsep:** Setiap transaksi, baik pemasukan maupun pengeluaran, harus dicatat.\n    *   **Praktik:** Catat semua penjualan, pembelian bahan baku, biaya operasional (listrik, sewa, transportasi), gaji, dan lain-lain. Anda bisa menggunakan buku kas sederhana, spreadsheet Excel, atau aplikasi akuntansi UMKM.\n    *   **Manfaat:** Dengan catatan yang rapi, Anda akan tahu persis uang Anda masuk dari mana dan keluar ke mana. Ini juga membantu Anda membuat laporan keuangan dasar.\n\n3.  **Buat Anggaran dan Rencanakan Keuangan:**\n    *   **Konsep:** Anggaran adalah peta jalan keuangan Anda. Ini membantu Anda merencanakan berapa banyak uang yang diharapkan masuk dan keluar dalam periode tertentu (misal: bulanan).\n    *   **Praktik:** Setelah Anda memiliki gambaran dari pencatatan, buat estimasi pemasukan dan alokasikan dana untuk setiap kategori pengeluaran (misalnya, **30%** untuk bahan baku, **20%** untuk operasional, **10%** untuk pemasaran, dll.).\n    *   **Manfaat:** Anda bisa mengontrol pengeluaran agar tidak melebihi pendapatan dan mengidentifikasi area mana yang mungkin perlu dihemat.\n\n4.  **Pantau Arus Kas Secara Rutin:**\n    *   **Konsep:** Arus kas adalah pergerakan uang masuk dan keluar dari bisnis Anda. Memantau ini berarti Anda tahu ketersediaan uang tunai Anda.\n    *   **Praktik:** Secara mingguan atau bulanan, bandingkan catatan pemasukan dan pengeluaran Anda. Pastikan selalu ada cukup uang tunai untuk menutupi biaya operasional sehari-hari.\n    *   **Manfaat:** Mencegah Anda kekurangan uang tunai untuk membayar kewajiban mendesak, dan membantu Anda melihat tren pendapatan dan pengeluaran.\n\nDengan menerapkan langkah-langkah dasar ini, Anda akan memiliki fondasi keuangan yang kuat untuk bisnis Anda. Apakah Anda ingin saya bantu dengan tips spesifik tentang bagaimana cara memulai pencatatan keuangan bisnis Anda?",
+    "timestamp": "2025-11-04 05:14:48.921000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098bd18b4c3005bd13b2b8",
+    "user_id": "69098bc98b4c3005bd13b2b7",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:14:57.641000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098bd18b4c3005bd13b2b9",
+    "user_id": "69098bc98b4c3005bd13b2b7",
+    "role": "assistant",
+    "message": "Halo! Selamat datang. Saya adalah asisten keuangan AI Anda yang siap membantu UMKM Anda dalam mengelola keuangan.\n\nBerdasarkan data yang Anda berikan saat ini, saya melihat bahwa semua **Total Pemasukan**, **Total Pengeluaran**, dan **Saldo** Anda masih menunjukkan angka **Rp 0**, dengan **Jumlah Transaksi** sebanyak **0**. Ini berarti belum ada catatan transaksi keuangan yang masuk. Kategori pemasukan dan pengeluaran juga masih kosong.\n\nUntuk bisa memberikan saran yang paling relevan dan analisis mendalam, penting bagi kita untuk mulai mencatat setiap transaksi keuangan usaha Anda. Dengan data ini, kita bisa:\n*   Memantau aliran kas (cash flow) dengan lebih baik\n*   Mengidentifikasi kategori pengeluaran terbesar\n*   Merencanakan anggaran yang lebih efektif\n*   Mengambil keputusan bisnis yang lebih strategis\n\nApakah Anda ingin saya bantu bagaimana cara memulai mencatat transaksi keuangan, atau ada pertanyaan lain mengenai manajemen keuangan UMKM Anda?",
+    "timestamp": "2025-11-04 05:14:57.642000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098bdb8b4c3005bd13b2ba",
+    "user_id": "69098bc98b4c3005bd13b2b7",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:15:07.818000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098bdb8b4c3005bd13b2bb",
+    "user_id": "69098bc98b4c3005bd13b2b7",
+    "role": "assistant",
+    "message": "Halo! Selamat datang di layanan asisten keuangan UMKM Anda.\n\nSaya adalah asisten keuangan AI yang siap membantu Anda mengelola keuangan usaha, memberikan saran, dan menjelaskan konsep keuangan dengan bahasa yang mudah dipahami.\n\nBerdasarkan data yang Anda berikan, saat ini data keuangan usaha Anda masih kosong:\n*   Total Pemasukan: **Rp 0**\n*   Total Pengeluaran: **Rp 0**\n*   Saldo: **Rp 0**\n*   Jumlah Transaksi: **0**\n*   Kategori Pengeluaran Terbanyak: None\n\nAgar saya bisa memberikan analisis dan saran yang lebih spesifik, mari kita mulai dengan memasukkan atau membahas data keuangan Anda.\n\nAnda bisa memulai dengan menanyakan hal-hal seperti:\n1.  \"Bagaimana cara memulai pencatatan keuangan untuk UMKM?\"\n2.  \"Apa saja kategori pemasukan dan pengeluaran yang umum untuk usaha kecil?\"\n3.  \"Bagaimana cara membuat anggaran sederhana?\"\n\nSaya siap membantu Anda. Apa yang ingin Anda diskusikan atau pelajari hari ini tentang keuangan UMKM Anda?",
+    "timestamp": "2025-11-04 05:15:07.820000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098be48b4c3005bd13b2bd",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "user",
+    "message": "Test message 0",
+    "timestamp": "2025-11-04 05:15:16.209000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098be48b4c3005bd13b2be",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "assistant",
+    "message": "Halo! Selamat datang. Saya siap membantu Anda mengelola keuangan UMKM Anda.\n\nBerdasarkan data yang saya miliki, saat ini total pemasukan, pengeluaran, dan saldo usaha Anda masih **Rp 0**.\n\nKarena data keuangan Anda belum tersedia, saya belum bisa memberikan analisis spesifik tentang kondisi keuangan usaha Anda. Namun, saya tetap bisa membantu Anda dengan:\n*   Menjelaskan konsep keuangan UMKM\n*   Memberikan tips praktis manajemen keuangan\n*   Membantu Anda memulai pencatatan pemasukan dan pengeluaran\n\nApakah ada pertanyaan awal atau topik keuangan yang ingin Anda diskusikan hari ini?",
+    "timestamp": "2025-11-04 05:15:16.211000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098be98b4c3005bd13b2bf",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:15:21.959000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098be98b4c3005bd13b2c0",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:15:21.960000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098bed8b4c3005bd13b2c1",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:15:25.816000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098bed8b4c3005bd13b2c2",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:15:25.818000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098bf98b4c3005bd13b2c3",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "user",
+    "message": "Test message 3",
+    "timestamp": "2025-11-04 05:15:37.291000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098bf98b4c3005bd13b2c4",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "assistant",
+    "message": "Halo! Selamat datang di layanan asisten keuangan AI Anda. Saya siap membantu mengelola keuangan UMKM Anda.\n\nBerdasarkan data yang saya miliki, saat ini total pemasukan, pengeluaran, dan saldo UMKM Anda masih menunjukkan angka **Rp 0**. Begitu juga dengan jumlah transaksi yang tercatat, yaitu **0**.\n\nTidak apa-apa, ini adalah titik awal yang bagus! Banyak UMKM memulai dari sini. Untuk bisa memberikan saran yang akurat dan bermanfaat, kita perlu mulai mengumpulkan data keuangan Anda.\n\nBerikut adalah beberapa langkah awal yang sangat penting untuk memulai manajemen keuangan UMKM Anda:\n\n1.  **Mulai Pencatatan Transaksi Harian**: Catat setiap pemasukan dan pengeluaran, meskipun kecil. Ini akan menjadi fondasi untuk laporan keuangan Anda.\n2.  **Pisahkan Rekening Usaha dan Pribadi**: Ini krusial agar keuangan pribadi tidak bercampur dengan keuangan usaha. Dengan begitu, Anda bisa melihat performa bisnis secara jelas.\n3.  **Identifikasi dan Kategorkan Transaksi**: Buat kategori pemasukan (misal: penjualan produk, jasa) dan pengeluaran (misal: bahan baku, gaji, sewa, listrik) agar lebih mudah dianalisis.\n\nApakah Anda ingin saya bantu jelaskan lebih lanjut mengenai cara memulai pencatatan ini, atau ada pertanyaan lain yang ingin Anda ajukan terkait keuangan UMKM Anda?",
+    "timestamp": "2025-11-04 05:15:37.292000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098bfb8b4c3005bd13b2c5",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "user",
+    "message": "Test message 4",
+    "timestamp": "2025-11-04 05:15:39.749000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098bfb8b4c3005bd13b2c6",
+    "user_id": "69098bdc8b4c3005bd13b2bc",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:15:39.751000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c078b4c3005bd13b2cb",
+    "user_id": "69098bfe8b4c3005bd13b2ca",
+    "role": "user",
+    "message": "Test question",
+    "timestamp": "2025-11-04 05:15:51.700000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c078b4c3005bd13b2cc",
+    "user_id": "69098bfe8b4c3005bd13b2ca",
+    "role": "assistant",
+    "message": "Halo! Saya siap membantu Anda sebagai asisten keuangan AI untuk UMKM Anda.\n\nSaya memahami bahwa saat ini data keuangan Anda masih kosong (**Total Pemasukan: Rp 0**, **Total Pengeluaran: Rp 0**, **Saldo: Rp 0**, dll). Ini adalah titik awal yang bagus untuk mulai membangun sistem keuangan yang teratur.\n\nSilakan ajukan pertanyaan Anda mengenai keuangan, bisnis, UMKM, atau manajemen usaha, dan saya akan memberikan saran yang jelas, praktis, dan mudah dipahami.",
+    "timestamp": "2025-11-04 05:15:51.701000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c4ce51ee89c52e6a649",
+    "user_id": "69098c40e51ee89c52e6a648",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan bisnis?",
+    "timestamp": "2025-11-04 05:17:00.653000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c4ce51ee89c52e6a64a",
+    "user_id": "69098c40e51ee89c52e6a648",
+    "role": "assistant",
+    "message": "Halo! Tentu, saya akan bantu menjelaskan bagaimana cara mengelola keuangan bisnis Anda agar lebih teratur dan berkembang. Ini adalah langkah yang sangat penting untuk setiap UMKM.\n\nMeskipun saat ini data keuangan Anda masih kosong (Total Pemasukan: **Rp 0**, Total Pengeluaran: **Rp 0**, Saldo: **Rp 0**), ada beberapa prinsip dasar yang bisa langsung Anda terapkan dari awal:\n\nBerikut adalah beberapa tips praktis dan actionable untuk mengelola keuangan bisnis Anda:\n\n1.  **Pisahkan Keuangan Pribadi dan Bisnis**: Ini adalah langkah paling fundamental. Jangan mencampuradukkan uang pribadi dengan uang hasil penjualan atau modal bisnis Anda.\n    *   **Contoh Implementasi**: Buka rekening bank terpisah khusus untuk bisnis Anda. Gunakan kartu debit atau transfer dari rekening bisnis untuk semua pengeluaran usaha, dan masukkan semua pemasukan bisnis ke rekening ini. Ini akan memudahkan Anda melacak kinerja finansial bisnis.\n\n2.  **Lakukan Pencatatan Keuangan Teratur**: Setiap transaksi, baik pemasukan maupun pengeluaran, harus dicatat. Ini membantu Anda melihat ke mana uang Anda pergi dan dari mana uang Anda berasal.\n    *   **Contoh Implementasi**: Anda bisa menggunakan buku kas sederhana, spreadsheet Excel, atau aplikasi keuangan UMKM. Catat detail seperti tanggal, jumlah, deskripsi, dan kategori transaksi (misalnya: Pemasukan Penjualan, Pengeluaran Bahan Baku, Gaji Karyawan, Biaya Listrik).\n\n3.  **Buat Anggaran Bisnis**: Anggaran adalah rencana keuangan Anda. Dengan anggaran, Anda menetapkan batas untuk pengeluaran di setiap kategori dan memproyeksikan pemasukan.\n    *   **Contoh Implementasi**: Tentukan berapa perkiraan biaya operasional bulanan (sewa, gaji, bahan baku, pemasaran) dan berapa target penjualan Anda. Coba patuhi anggaran ini dan tinjau di akhir bulan apakah ada perbedaan signifikan.\n\n4.  **Monitor Arus Kas (Cash Flow)**: Pahami berapa banyak uang yang masuk dan keluar dari bisnis Anda secara berkala. Arus kas yang sehat berarti Anda memiliki cukup uang tunai untuk membayar semua kewajiban tepat waktu.\n    *   **Konsep Sederhana**: Ini seperti napas bisnis Anda. Uang masuk adalah \"menghirup\", uang keluar adalah \"mengembuskan\". Pastikan Anda lebih banyak menghirup daripada mengembuskan agar bisnis tetap hidup.\n    *   **Contoh Implementasi**: Secara rutin (misalnya mingguan atau bulanan), periksa saldo rekening bisnis Anda dan bandingkan dengan catatan pemasukan dan pengeluaran. Ini akan membantu Anda mengidentifikasi potensi masalah likuiditas sebelum terjadi.\n\nDengan menerapkan tips-tips ini dari awal, Anda akan memiliki fondasi yang kuat untuk pertumbuhan bisnis yang sehat.\n\nApakah Anda ingin saya bantu menjelaskan lebih lanjut salah satu tips di atas, atau mungkin Anda ingin saya berikan contoh kategori pemasukan dan pengeluaran yang umum untuk UMKM?",
+    "timestamp": "2025-11-04 05:17:00.654000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c55e51ee89c52e6a64e",
+    "user_id": "69098c4de51ee89c52e6a64d",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:17:09.117000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c55e51ee89c52e6a64f",
+    "user_id": "69098c4de51ee89c52e6a64d",
+    "role": "assistant",
+    "message": "Baik, saya telah memahami peran saya sebagai asisten keuangan AI untuk UMKM di Indonesia dan siap membantu Anda.\n\nSaya juga sudah mencatat data keuangan yang Anda berikan, di mana saat ini:\n*   Total Pemasukan: **Rp 0**\n*   Total Pengeluaran: **Rp 0**\n*   Saldo: **Rp 0**\n*   Jumlah Transaksi: **0**\n*   Kategori Pemasukan dan Pengeluaran: (Belum ada data)\n\nSaya siap menerima pertanyaan Anda terkait keuangan, bisnis, atau manajemen usaha Anda. Silakan sampaikan apa yang ingin Anda diskusikan, saya akan bantu dengan jelas dan praktis.",
+    "timestamp": "2025-11-04 05:17:09.119000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c58e51ee89c52e6a650",
+    "user_id": "69098c4de51ee89c52e6a64d",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:17:12.690000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c58e51ee89c52e6a651",
+    "user_id": "69098c4de51ee89c52e6a64d",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut mengenai keuangan UMKM Anda?",
+    "timestamp": "2025-11-04 05:17:12.691000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c5fe51ee89c52e6a653",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "user",
+    "message": "Test message 0",
+    "timestamp": "2025-11-04 05:17:19.182000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c5fe51ee89c52e6a654",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "assistant",
+    "message": "Halo! Saya siap membantu Anda sebagai asisten keuangan AI untuk UMKM.\n\nBerdasarkan data yang saya miliki saat ini, usaha Anda belum memiliki catatan transaksi. Berikut ringkasan data keuangan Anda:\n*   Total Pemasukan: **Rp 0**\n*   Total Pengeluaran: **Rp 0**\n*   Saldo: **Rp 0**\n*   Jumlah Transaksi: **0**\n*   Kategori Pengeluaran Terbanyak: Tidak ada data\n*   Kategori Pemasukan: Belum ada data\n*   Kategori Pengeluaran: Belum ada data\n\nIni adalah titik awal yang baik untuk mulai mencatat keuangan Anda! Dengan data yang lengkap, saya bisa memberikan analisis dan saran yang lebih spesifik untuk membantu pertumbuhan UMKM Anda.\n\nApakah Anda ingin saya membantu Anda dalam memulai pencatatan keuangan, memahami konsep dasar keuangan, atau ada pertanyaan lain seputar manajemen keuangan UMKM yang bisa saya bantu?",
+    "timestamp": "2025-11-04 05:17:19.184000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c63e51ee89c52e6a655",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:17:23.935000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c63e51ee89c52e6a656",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:17:23.938000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c6be51ee89c52e6a657",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:17:31.044000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c6be51ee89c52e6a658",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "assistant",
+    "message": "Halo! Selamat datang. Saya siap membantu Anda dalam mengelola keuangan UMKM Anda.\n\nBerdasarkan data keuangan yang saya miliki saat ini, seluruh informasi masih menunjukkan **Rp 0** untuk pemasukan, pengeluaran, saldo, dan jumlah transaksi. Ini berarti kita belum memiliki data untuk dianalisis lebih lanjut.\n\nAgar saya bisa memberikan saran yang paling relevan dan actionable untuk Anda, mari kita mulai dengan memasukkan beberapa data keuangan.\n\nBerikut beberapa hal yang bisa Anda lakukan atau tanyakan kepada saya:\n*   Bagaimana cara memulai pencatatan keuangan untuk UMKM?\n*   Apa saja kategori pemasukan dan pengeluaran yang penting untuk dicatat?\n*   Bagaimana tips untuk mengelola kas UMKM yang baru?\n*   Anda juga bisa langsung memberitahu saya data pemasukan atau pengeluaran yang ingin Anda catat.\n\nApakah ada pertanyaan spesifik tentang keuangan UMKM Anda atau Anda ingin saya bantu bagaimana cara memulai pencatatan?",
+    "timestamp": "2025-11-04 05:17:31.045000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c75e51ee89c52e6a659",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "user",
+    "message": "Test message 3",
+    "timestamp": "2025-11-04 05:17:41.186000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c75e51ee89c52e6a65a",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "assistant",
+    "message": "Halo! Saya adalah asisten keuangan AI Anda yang siap membantu UMKM Anda di Indonesia. Saya lihat data keuangan Anda saat ini masih kosong, dengan **Total Pemasukan Rp 0** dan **Total Pengeluaran Rp 0**.\n\nTidak masalah jika data Anda masih nol, ini adalah titik awal yang bagus untuk mulai menata keuangan usaha Anda! Untuk UMKM seperti Anda yang baru memulai atau belum rutin mencatat transaksi, fokus utama kita adalah membangun fondasi keuangan yang kuat.\n\nBerikut beberapa langkah praktis yang bisa Anda terapkan segera:\n1.  **Mulai Mencatat Setiap Transaksi:** Catatlah semua pemasukan dan pengeluaran, sekecil apapun. Ini adalah langkah paling fundamental untuk memahami kondisi keuangan Anda. Anda bisa menggunakan buku kas sederhana atau aplikasi pencatat keuangan.\n2.  **Pisahkan Keuangan Pribadi & Usaha:** Ini sangat penting! Jangan campurkan uang pribadi dan uang usaha. Buat rekening bank terpisah untuk bisnis Anda. Ini akan memudahkan Anda melacak kinerja usaha dan menghindari kebingungan.\n3.  **Buat Anggaran Sederhana:** Tentukan estimasi pemasukan dan pengeluaran Anda untuk periode tertentu (misal: bulanan). Anggaran akan menjadi panduan Anda dalam mengelola dana dan mencegah pengeluaran berlebihan.\n4.  **Pahami Kategori Keuangan Anda:** Mulailah memikirkan kategori pemasukan (misal: penjualan produk A, penjualan produk B) dan pengeluaran (misal: bahan baku, gaji, sewa, listrik). Ini akan membantu Anda melihat kemana uang Anda pergi.\n\nApakah Anda ingin saya bantu dengan tips lebih lanjut tentang cara mencatat keuangan, atau ada pertanyaan lain yang ingin Anda diskusikan?",
+    "timestamp": "2025-11-04 05:17:41.188000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c77e51ee89c52e6a65b",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "user",
+    "message": "Test message 4",
+    "timestamp": "2025-11-04 05:17:43.752000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c77e51ee89c52e6a65c",
+    "user_id": "69098c58e51ee89c52e6a652",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:17:43.755000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098c83e51ee89c52e6a661",
+    "user_id": "69098c7ee51ee89c52e6a660",
+    "role": "user",
+    "message": "Test question",
+    "timestamp": "2025-11-04 05:17:55.281000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098c83e51ee89c52e6a662",
+    "user_id": "69098c7ee51ee89c52e6a660",
+    "role": "assistant",
+    "message": "Halo! Saya siap membantu Anda sebagai asisten keuangan AI untuk UMKM Anda. Silakan sampaikan pertanyaan Anda mengenai keuangan atau bisnis, saya akan berusaha menjawabnya dengan jelas dan memberikan saran praktis.",
+    "timestamp": "2025-11-04 05:17:55.282000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098cc9ddb50d80b31e75db",
+    "user_id": "69098cbdddb50d80b31e75da",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan bisnis?",
+    "timestamp": "2025-11-04 05:19:05.473000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098cc9ddb50d80b31e75dc",
+    "user_id": "69098cbdddb50d80b31e75da",
+    "role": "assistant",
+    "message": "Tentu, mari kita bahas cara mengelola keuangan bisnis Anda! Mengelola keuangan dengan baik adalah kunci keberhasilan UMKM, bahkan saat ini data keuangan Anda masih menunjukkan **Rp 0** untuk pemasukan dan pengeluaran. Ini adalah momen yang tepat untuk memulai fondasi yang kuat.\n\nBerikut adalah beberapa langkah praktis untuk mengelola keuangan bisnis Anda:\n\n1.  **Pisahkan Keuangan Pribadi dan Bisnis**\n    *   Ini adalah langkah **paling fundamental**. Jangan campurkan uang pribadi dan uang usaha Anda.\n    *   **Mengapa penting?** Memudahkan Anda melihat keuntungan riil bisnis, menghindari penggunaan dana bisnis untuk keperluan pribadi, dan mempermudah pelaporan pajak di masa depan.\n    *   **Tips praktis:** Buka rekening bank terpisah khusus untuk bisnis Anda.\n\n2.  **Catat Setiap Transaksi Keuangan**\n    *   Meskipun saat ini Anda memiliki **0 transaksi**, mulailah kebiasaan ini dari sekarang. Setiap pemasukan dan setiap pengeluaran, sekecil apa pun, harus dicatat.\n    *   **Contoh:** Uang masuk dari penjualan produk, uang keluar untuk membeli bahan baku, membayar listrik, atau gaji karyawan.\n    *   **Tips praktis:** Gunakan buku catatan khusus, spreadsheet sederhana (Excel/Google Sheets), atau aplikasi keuangan UMKM untuk mencatat ini. Cantumkan tanggal, deskripsi, jumlah, dan kategori transaksi.\n\n3.  **Buat Anggaran Bisnis (Budgeting)**\n    *   Rencanakan pemasukan dan pengeluaran Anda untuk periode tertentu (misal: bulanan).\n    *   **Manfaat:** Membantu Anda mengontrol pengeluaran, memastikan dana tersedia untuk operasional, dan menetapkan target penjualan.\n    *   **Tips praktis:** Mulai dengan mengestimasi biaya operasional tetap (sewa, gaji) dan variabel (bahan baku, listrik). Alokasikan dana untuk setiap kategori.\n\n4.  **Pantau Arus Kas (Cash Flow) Secara Rutin**\n    *   Arus kas adalah pergerakan uang masuk dan keluar dari bisnis Anda.\n    *   **Mengapa penting?** Memastikan Anda memiliki cukup uang tunai untuk membayar tagihan dan operasional. Bisnis bisa untung di atas kertas tapi bangkrut karena kekurangan kas.\n    *   **Tips praktis:** Setiap minggu atau bulan, periksa berapa banyak uang yang masuk dan keluar. Pastikan uang masuk lebih besar dari uang keluar.\n\n5.  **Evaluasi Kinerja Keuangan Sederhana**\n    *   Setelah Anda mulai mencatat, Anda bisa melihat gambaran umum kondisi keuangan.\n    *   **Contoh:** Bandingkan total pemasukan dengan total pengeluaran Anda setiap bulan untuk mengetahui keuntungan atau kerugian.\n    *   **Tips praktis:** Setelah Anda mulai mencatat, Anda akan bisa melihat **kategori pengeluaran terbanyak** atau **kategori pemasukan terbesar**. Ini akan menjadi dasar untuk pengambilan keputusan di masa depan.\n\nSaat ini, karena data Anda masih kosong, fokus utama adalah memulai **pencatatan transaksi** secara konsisten. Ini akan menjadi pondasi bagi semua analisis dan keputusan keuangan di masa mendatang.\n\nApakah Anda ingin saya memberikan contoh cara mencatat transaksi awal untuk bisnis Anda?",
+    "timestamp": "2025-11-04 05:19:05.474000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098cd1ddb50d80b31e75e0",
+    "user_id": "69098ccaddb50d80b31e75df",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:19:13.321000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098cd1ddb50d80b31e75e1",
+    "user_id": "69098ccaddb50d80b31e75df",
+    "role": "assistant",
+    "message": "Halo! Selamat datang.\n\nSaya adalah asisten keuangan AI yang didesain khusus untuk membantu UMKM seperti usaha Anda di Indonesia. Saya melihat bahwa saat ini data keuangan Anda (Total Pemasukan, Total Pengeluaran, Saldo, dan Jumlah Transaksi) semuanya masih menunjukkan **Rp 0**, dan belum ada detail kategori pemasukan atau pengeluaran yang tercatat.\n\nSaya siap membantu Anda dalam mengelola keuangan, memberikan saran, atau menjelaskan konsep keuangan UMKM.\n\nBagaimana saya bisa membantu Anda hari ini? Apakah ada pertanyaan tentang keuangan UMKM atau manajemen usaha yang ingin Anda diskusikan?",
+    "timestamp": "2025-11-04 05:19:13.323000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098cd8ddb50d80b31e75e2",
+    "user_id": "69098ccaddb50d80b31e75df",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:19:20.271000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098cd8ddb50d80b31e75e3",
+    "user_id": "69098ccaddb50d80b31e75df",
+    "role": "assistant",
+    "message": "Halo! Terima kasih atas pesan Anda. Saya siap membantu Anda sebagai asisten keuangan AI untuk UMKM Anda di Indonesia.\n\nSaya di sini untuk membantu Anda memahami keuangan usaha, memberikan saran berdasarkan data (saat data sudah tersedia), menjelaskan konsep-konsep keuangan, dan memberikan tips praktis yang bisa langsung Anda terapkan. Saya akan selalu menggunakan Bahasa Indonesia yang baik dan sopan.\n\nSaat ini, data keuangan Anda menunjukkan:\n- Total Pemasukan: **Rp 0**\n- Total Pengeluaran: **Rp 0**\n- Saldo: **Rp 0**\n- Jumlah Transaksi: **0**\n- Kategori Pengeluaran Terbanyak: **Tidak ada data**\n\nJangan khawatir jika data masih kosong, ini adalah awal yang baik untuk memulai pencatatan keuangan yang teratur.\n\nSilakan sampaikan pertanyaan Anda mengenai keuangan, bisnis, atau manajemen UMKM. Saya siap membantu!",
+    "timestamp": "2025-11-04 05:19:20.272000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098ce5ddb50d80b31e75e5",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "user",
+    "message": "Test message 0",
+    "timestamp": "2025-11-04 05:19:33.847000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098ce5ddb50d80b31e75e6",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "assistant",
+    "message": "Halo! Selamat datang. Saya siap membantu Anda sebagai asisten keuangan AI untuk UMKM Anda.\n\nBerdasarkan data keuangan yang Anda berikan, saat ini total pemasukan, pengeluaran, dan saldo Anda masih **Rp 0**, dengan **0** transaksi. Kategori pemasukan dan pengeluaran juga belum terisi.\n\nUntuk memulai perjalanan keuangan UMKM Anda, berikut beberapa tips praktis yang bisa langsung Anda terapkan agar pencatatan keuangan bisnis Anda rapi sejak awal:\n\n1.  **Pencatatan Keuangan Rutin:** Catat setiap transaksi, baik pemasukan maupun pengeluaran, sekecil apapun. Ini adalah pondasi untuk memahami kondisi finansial bisnis Anda di kemudian hari.\n2.  **Pisahkan Keuangan Pribadi & Bisnis:** Gunakan rekening bank terpisah untuk bisnis dan pribadi. Ini akan sangat membantu dalam melihat performa bisnis secara objektif dan memudahkan pelaporan pajak.\n3.  **Buat Anggaran Sederhana:** Mulai dengan membuat perkiraan pemasukan dan pengeluaran Anda setiap bulan. Ini membantu Anda mengontrol pengeluaran dan merencanakan keuangan lebih baik.\n4.  **Kategorikan Transaksi:** Mulai identifikasi kategori-kategori utama pemasukan (misal: Penjualan Produk, Jasa) dan pengeluaran (misal: Bahan Baku, Gaji Karyawan, Sewa, Pemasaran). Ini akan memudahkan Anda melihat ke mana uang Anda pergi.\n\nApakah ada hal spesifik yang ingin Anda tanyakan atau ingin saya bantu lebih lanjut terkait langkah awal pengelolaan keuangan UMKM Anda?",
+    "timestamp": "2025-11-04 05:19:33.850000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098ce9ddb50d80b31e75e7",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 05:19:37.582000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098ce9ddb50d80b31e75e8",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "assistant",
+    "message": "Halo! Saya adalah asisten keuangan AI Anda untuk UMKM.\n\nSaya siap membantu Anda dengan pertanyaan seputar keuangan, bisnis, atau manajemen usaha Anda. Silakan sampaikan apa yang ingin Anda diskusikan hari ini!",
+    "timestamp": "2025-11-04 05:19:37.584000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098cecddb50d80b31e75e9",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 05:19:40.812000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098cecddb50d80b31e75ea",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut mengenai keuangan UMKM Anda?",
+    "timestamp": "2025-11-04 05:19:40.814000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098cefddb50d80b31e75eb",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "user",
+    "message": "Test message 3",
+    "timestamp": "2025-11-04 05:19:43.426000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098cefddb50d80b31e75ec",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut mengenai keuangan UMKM Anda?",
+    "timestamp": "2025-11-04 05:19:43.428000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098cf3ddb50d80b31e75ed",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "user",
+    "message": "Test message 4",
+    "timestamp": "2025-11-04 05:19:47.476000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098cf3ddb50d80b31e75ee",
+    "user_id": "69098cd8ddb50d80b31e75e4",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut?",
+    "timestamp": "2025-11-04 05:19:47.477000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69098d02ddb50d80b31e75f3",
+    "user_id": "69098cf8ddb50d80b31e75f2",
+    "role": "user",
+    "message": "Test question",
+    "timestamp": "2025-11-04 05:20:02.385000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69098d02ddb50d80b31e75f4",
+    "user_id": "69098cf8ddb50d80b31e75f2",
+    "role": "assistant",
+    "message": "Selamat datang! Saya adalah asisten keuangan AI Anda yang siap membantu UMKM di Indonesia.\n\nBerdasarkan data keuangan yang Anda berikan, saat ini terlihat bahwa **Total Pemasukan**, **Total Pengeluaran**, **Saldo**, dan **Jumlah Transaksi** Anda masih berada di angka **Rp 0**. Kategori pemasukan dan pengeluaran juga belum terisi.\n\nUntuk bisa memberikan analisis dan saran yang paling relevan dan spesifik bagi usaha Anda, saya membutuhkan data transaksi. Setelah Anda mulai memasukkan pemasukan dan pengeluaran, saya bisa membantu Anda untuk:\n*   Menganalisis performa keuangan usaha Anda.\n*   Mengidentifikasi area pengeluaran terbesar dan potensi penghematan.\n*   Memberikan tips praktis untuk mengelola arus kas dan mengembangkan bisnis.\n*   Menjelaskan konsep keuangan UMKM dengan bahasa sederhana.\n\nJangan ragu untuk memulai dengan memasukkan transaksi pertama Anda, atau tanyakan kepada saya mengenai konsep keuangan UMKM secara umum yang ingin Anda ketahui.\n\nAda pertanyaan spesifik mengenai keuangan UMKM Anda hari ini yang bisa saya bantu?",
+    "timestamp": "2025-11-04 05:20:02.387000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909eb869bf118fcff91ee04",
+    "user_id": "6909eb849bf118fcff91ee03",
+    "role": "user",
+    "message": "Bagaimana cara mengelola keuangan bisnis?",
+    "timestamp": "2025-11-04 12:03:18.624000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null,
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909eb869bf118fcff91ee05",
+    "user_id": "6909eb849bf118fcff91ee03",
+    "role": "assistant",
+    "message": "This is a test AI response about financial advice.",
+    "timestamp": "2025-11-04 12:03:18.626000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909eb879bf118fcff91ee09",
+    "user_id": "6909eb879bf118fcff91ee08",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 12:03:19.947000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null,
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909eb879bf118fcff91ee0a",
+    "user_id": "6909eb879bf118fcff91ee08",
+    "role": "assistant",
+    "message": "This is a test AI response about financial advice.",
+    "timestamp": "2025-11-04 12:03:19.948000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909eb879bf118fcff91ee0b",
+    "user_id": "6909eb879bf118fcff91ee08",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 12:03:19.960000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null,
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909eb879bf118fcff91ee0c",
+    "user_id": "6909eb879bf118fcff91ee08",
+    "role": "assistant",
+    "message": "This is a test AI response about financial advice.",
+    "timestamp": "2025-11-04 12:03:19.961000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee0e",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "user",
+    "message": "Test message 0",
+    "timestamp": "2025-11-04 12:03:20.403000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null,
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee0f",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "assistant",
+    "message": "This is a test AI response about financial advice.",
+    "timestamp": "2025-11-04 12:03:20.403000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee10",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "user",
+    "message": "Test message 1",
+    "timestamp": "2025-11-04 12:03:20.411000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null,
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee11",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "assistant",
+    "message": "This is a test AI response about financial advice.",
+    "timestamp": "2025-11-04 12:03:20.412000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee12",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "user",
+    "message": "Test message 2",
+    "timestamp": "2025-11-04 12:03:20.420000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null,
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee13",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "assistant",
+    "message": "This is a test AI response about financial advice.",
+    "timestamp": "2025-11-04 12:03:20.421000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee14",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "user",
+    "message": "Test message 3",
+    "timestamp": "2025-11-04 12:03:20.430000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null,
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee15",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "assistant",
+    "message": "This is a test AI response about financial advice.",
+    "timestamp": "2025-11-04 12:03:20.430000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee16",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "user",
+    "message": "Test message 4",
+    "timestamp": "2025-11-04 12:03:20.439000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null,
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909eb889bf118fcff91ee17",
+    "user_id": "6909eb889bf118fcff91ee0d",
+    "role": "assistant",
+    "message": "This is a test AI response about financial advice.",
+    "timestamp": "2025-11-04 12:03:20.441000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6909eb899bf118fcff91ee1c",
+    "user_id": "6909eb899bf118fcff91ee1b",
+    "role": "user",
+    "message": "Test question",
+    "timestamp": "2025-11-04 12:03:21.350000",
+    "context": {
+      "financial_context": {
+        "total_income": 0,
+        "total_expense": 0,
+        "balance": 0,
+        "transaction_count": 0,
+        "income_by_category": {},
+        "expense_by_category": {},
+        "average_income": 0,
+        "average_expense": 0,
+        "most_frequent_expense_category": null,
+        "largest_expense": null,
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6909eb899bf118fcff91ee1d",
+    "user_id": "6909eb899bf118fcff91ee1b",
+    "role": "assistant",
+    "message": "This is a test AI response about financial advice.",
+    "timestamp": "2025-11-04 12:03:21.351000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "691161b2a167c8ded0e4fe55",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "user",
+    "message": "Apa itu quotation",
+    "timestamp": "2025-11-10 03:53:22.280000",
+    "context": {
+      "financial_context": {
+        "total_income": 44443348.0,
+        "total_expense": 30183501.0,
+        "balance": 14259847.0,
+        "transaction_count": 40,
+        "income_by_category": {
+          "Penjualan": 16932651.0,
+          "Lainnya": 6926084.0,
+          "Investasi": 20584613.0
+        },
+        "expense_by_category": {
+          "Operasional": 1859071.0,
+          "Sewa": 7161475.0,
+          "Gaji": 15889706.0,
+          "Marketing": 1323536.0,
+          "Lainnya": 3511122.0,
+          "Bahan Baku": 438591.0
+        },
+        "average_income": 2777709.25,
+        "average_expense": 1257645.875,
+        "most_frequent_expense_category": "Operasional",
+        "largest_expense": {
+          "amount": 4899011.0,
+          "category": "Gaji",
+          "date": "2025-08-28T06:37:39.117000"
+        },
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "691161b2a167c8ded0e4fe56",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "assistant",
+    "message": "Halo! Tentu, saya akan bantu jelaskan apa itu **quotation** dalam konteks bisnis, khususnya untuk UMKM seperti Anda.\n\n---\n\n**Quotation** (atau sering juga disebut **\"kuotasi\"** atau **\"penawaran harga\"**) adalah sebuah dokumen formal yang dibuat oleh penjual atau penyedia jasa untuk calon pembeli. Dokumen ini berisi rincian harga, syarat-syarat, dan ketentuan untuk barang atau jasa tertentu yang akan dijual.\n\nBerikut adalah poin-poin penting mengenai quotation:\n*   **Tujuan Utama:** Memberikan informasi harga yang jelas dan detail kepada calon pelanggan. Ini membantu calon pembeli dalam membuat keputusan dan membandingkan penawaran dari berbagai pemasok.\n*   **Isi Quotation:** Biasanya mencakup daftar barang/jasa, jumlah (kuantitas), harga satuan, total harga, spesifikasi produk, syarat pembayaran (misalnya, pembayaran di muka, cicilan), tanggal kadaluarsa penawaran, dan terkadang juga perkiraan waktu pengiriman.\n*   **Pentingnya bagi UMKM:**\n    *   **Profesionalisme:** Menunjukkan bahwa usaha Anda serius dan terorganisir.\n    *   **Transparansi:** Memberikan kejelasan tentang harga, sehingga mengurangi potensi kesalahpahaman di kemudian hari.\n    *   **Dasar Negosiasi:** Dapat menjadi titik awal untuk diskusi atau negosiasi harga sebelum adanya kesepakatan final.\n    *   **Mengikat:** Jika diterima oleh pembeli dan sesuai dengan syarat, quotation bisa menjadi dasar untuk kontrak atau pesanan pembelian.\n\nJadi, ketika Anda menerima atau membuat sebuah quotation, Anda sedang berhadapan dengan sebuah proposal harga resmi yang sangat penting dalam proses transaksi bisnis.",
+    "timestamp": "2025-11-10 03:53:22.320000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "69116ceca167c8ded0e4fe57",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "user",
+    "message": "adakah tips untuk keuangan saya saat ini?",
+    "timestamp": "2025-11-10 04:41:16.905000",
+    "context": {
+      "financial_context": {
+        "total_income": 44443348.0,
+        "total_expense": 30183501.0,
+        "balance": 14259847.0,
+        "transaction_count": 40,
+        "income_by_category": {
+          "Penjualan": 16932651.0,
+          "Lainnya": 6926084.0,
+          "Investasi": 20584613.0
+        },
+        "expense_by_category": {
+          "Operasional": 1859071.0,
+          "Sewa": 7161475.0,
+          "Gaji": 15889706.0,
+          "Marketing": 1323536.0,
+          "Lainnya": 3511122.0,
+          "Bahan Baku": 438591.0
+        },
+        "average_income": 2777709.25,
+        "average_expense": 1257645.875,
+        "most_frequent_expense_category": "Operasional",
+        "largest_expense": {
+          "amount": 4899011.0,
+          "category": "Gaji",
+          "date": "2025-08-28T06:37:39.117000"
+        },
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "69116ceca167c8ded0e4fe58",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "assistant",
+    "message": "Halo! Tentu, saya akan dengan senang hati memberikan beberapa tips untuk keuangan UMKM Anda saat ini, berdasarkan data yang Anda berikan.\n\nSecara keseluruhan, kondisi keuangan Anda menunjukkan hasil yang positif! Anda memiliki saldo kas sebesar **Rp 14.259.847**, yang berarti pemasukan Anda (Total Pemasukan: **Rp 44.443.348**) lebih besar dari pengeluaran Anda (Total Pengeluaran: **Rp 30.183.501**). Ini adalah indikator yang sangat baik dan menunjukkan bahwa bisnis Anda menghasilkan keuntungan.\n\nMari kita selami lebih detail untuk memberikan tips yang lebih spesifik:\n\n**Analisis Singkat Pemasukan & Pengeluaran Anda:**\n\n*   **Pemasukan:**\n    *   Pemasukan dari **Investasi** (**Rp 20.584.613**) adalah kontributor terbesar, bahkan melebihi **Penjualan** (**Rp 16.932.651**). Ini menarik dan bisa menjadi kekuatan atau area yang perlu dievaluasi tergantung pada model bisnis utama Anda.\n*   **Pengeluaran:**\n    *   **Gaji** adalah pos pengeluaran terbesar Anda dengan **Rp 15.889.706**, diikuti oleh **Sewa** sebesar **Rp 7.161.475**. Kedua kategori ini merupakan fokus utama untuk penghematan atau optimasi.\n    *   Perlu diperhatikan, meskipun Anda menyebut \"Operasional\" sebagai kategori pengeluaran terbanyak, berdasarkan detailnya, Gaji dan Sewa jauh lebih besar dari pengeluaran \"Operasional\" spesifik Anda (**Rp 1.859.071**).\n\n**Tips Keuangan untuk UMKM Anda Saat Ini:**\n\n1.  **Optimalkan Pengeluaran Terbesar (Gaji & Sewa):**\n    *   **Gaji:** Dengan **Rp 15.889.706** sebagai pengeluaran terbesar, tinjau kembali efisiensi dan produktivitas tim Anda. Apakah ada tugas yang bisa diotomatisasi, atau apakah struktur tim sudah paling efisien? Memastikan setiap rupiah gaji berkontribusi maksimal pada bisnis sangat penting.\n    *   **Sewa:** Sebesar **Rp 7.161.475**, ini adalah pos pengeluaran tetap yang besar. Jika kontrak sewa akan berakhir, pertimbangkan untuk menegosiasikan ulang atau mencari alternatif yang lebih hemat biaya jika memungkinkan, seperti ruang bersama (coworking space) atau lokasi yang lebih strategis dengan harga lebih baik.\n2.  **Manfaatkan Saldo Positif Anda dengan Bijak:**\n    *   Dengan saldo **Rp 14.259.847**, Anda berada dalam posisi yang baik. Alokasikan sebagian dari dana ini untuk:\n        *   **Dana Darurat Bisnis:** Sisihkan minimal 3-6 bulan pengeluaran operasional sebagai bantalan jika terjadi hal tak terduga.\n        *   **Investasi untuk Pertumbuhan:** Setelah dana darurat aman, sisanya bisa digunakan untuk investasi yang mendukung ekspansi, seperti meningkatkan kapasitas produksi, mengembangkan produk/layanan baru, atau mengalokasikan ke marketing yang terbukti efektif.\n3.  **Evaluasi Strategi Pemasukan (Penjualan vs. Investasi):**\n    *   Karena pemasukan dari **Investasi** lebih tinggi dari **Penjualan**, penting untuk memastikan ini adalah strategi yang disengaja. Jika fokus utama bisnis Anda adalah penjualan, mungkin perlu dilakukan analisis mengapa penjualan belum optimal dan bagaimana cara meningkatkannya (misalnya, dengan strategi pemasaran yang lebih gencar, diversifikasi produk, atau peningkatan kualitas layanan pelanggan). Jika fokusnya memang investasi, pastikan Anda memiliki strategi manajemen risiko yang kuat.\n4.  **Tingkatkan Analisis Data Keuangan Anda:**\n    *   Anda memiliki 40 transaksi. Ini adalah jumlah yang bagus untuk mulai melakukan analisis tren secara berkala. Perhatikan fluktuasi pemasukan dan pengeluaran dari waktu ke waktu. Dengan pemahaman yang lebih dalam, Anda dapat membuat keputusan yang lebih tepat untuk mengoptimalkan kinerja keuangan.\n    *   Pertimbangkan untuk menggunakan aplikasi atau software keuangan UMKM yang dapat membantu Anda melacak, mengkategorikan, dan menganalisis data ini dengan lebih mudah.\n5.  **Buat Anggaran dan Proyeksi Kas:**\n    *   Berdasarkan data historis ini, buatlah anggaran untuk bulan atau kuartal berikutnya. Ini akan membantu Anda mengontrol pengeluaran agar tidak melebihi batas dan menetapkan target pemasukan yang realistis. Proyeksi kas juga penting untuk melihat potensi ketersediaan dana di masa mendatang.\n\nFokus pada area-area ini akan membantu Anda tidak hanya menjaga stabilitas keuangan yang baik, tetapi juga mendorong pertumbuhan UMKM Anda ke level berikutnya.\n\nApakah ada area spesifik lain yang ingin Anda diskusikan lebih lanjut, misalnya tentang strategi peningkatan penjualan atau manajemen kas?",
+    "timestamp": "2025-11-10 04:41:16.916000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6911b57ba167c8ded0e4fe59",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "user",
+    "message": "1 + 1 sama dengan berapa",
+    "timestamp": "2025-11-10 09:50:51.491000",
+    "context": {
+      "financial_context": {
+        "total_income": 44443348.0,
+        "total_expense": 30183501.0,
+        "balance": 14259847.0,
+        "transaction_count": 40,
+        "income_by_category": {
+          "Penjualan": 16932651.0,
+          "Lainnya": 6926084.0,
+          "Investasi": 20584613.0
+        },
+        "expense_by_category": {
+          "Operasional": 1859071.0,
+          "Sewa": 7161475.0,
+          "Gaji": 15889706.0,
+          "Marketing": 1323536.0,
+          "Lainnya": 3511122.0,
+          "Bahan Baku": 438591.0
+        },
+        "average_income": 2777709.25,
+        "average_expense": 1257645.875,
+        "most_frequent_expense_category": "Operasional",
+        "largest_expense": {
+          "amount": 4899011.0,
+          "category": "Gaji",
+          "date": "2025-08-28T06:37:39.117000"
+        },
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6911b57ba167c8ded0e4fe5a",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "assistant",
+    "message": "Maaf, saya tidak mengerti permintaan Anda. Saya adalah asisten keuangan yang dirancang untuk membantu UMKM dengan pertanyaan dan saran seputar keuangan dan bisnis. Bisakah Anda mencoba dengan kata lain atau beri tahu saya jika Anda membutuhkan bantuan lebih lanjut mengenai keuangan UMKM Anda?",
+    "timestamp": "2025-11-10 09:50:51.496000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6911b58ca167c8ded0e4fe5b",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "user",
+    "message": "Berapa pendapatan saya bulan oktober?",
+    "timestamp": "2025-11-10 09:51:08.819000",
+    "context": {
+      "financial_context": {
+        "total_income": 3637468.0,
+        "total_expense": 10435256.0,
+        "balance": -6797788.0,
+        "transaction_count": 16,
+        "income_by_category": {
+          "Penjualan": 3152451.0,
+          "Lainnya": 485017.0
+        },
+        "expense_by_category": {
+          "Sewa": 3553823.0,
+          "Gaji": 2887813.0,
+          "Operasional": 1392277.0,
+          "Marketing": 1121586.0,
+          "Lainnya": 1479757.0
+        },
+        "average_income": 2777709.25,
+        "average_expense": 1257645.875,
+        "most_frequent_expense_category": "Operasional",
+        "largest_expense": {
+          "amount": 4899011.0,
+          "category": "Gaji",
+          "date": "2025-08-28T06:37:39.117000"
+        },
+        "period_type": "monthly",
+        "period_label": "October 2025",
+        "is_period_specific": true
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6911b58ca167c8ded0e4fe5c",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "assistant",
+    "message": "Halo! Tentu, saya akan bantu informasikan pendapatan Anda untuk bulan Oktober.\n\nBerdasarkan data keuangan Anda untuk bulan Oktober 2025, total pendapatan (pemasukan) Anda adalah sebesar **Rp 3.637.468**.\n\nRincian pemasukan Anda untuk bulan Oktober adalah sebagai berikut:\n*   **Penjualan**: **Rp 3.152.451**\n*   **Lainnya**: **Rp 485.017**\n\nMeskipun Anda memiliki pemasukan, perlu saya sampaikan bahwa di bulan Oktober ini, total pengeluaran Anda jauh lebih besar dari pemasukan, sehingga menyebabkan saldo negatif sebesar **Rp -6.797.788**. Ini adalah hal yang perlu kita perhatikan bersama.\n\nApakah Anda ingin saya memberikan beberapa tips untuk meningkatkan pemasukan atau mengelola pengeluaran Anda di bulan-bulan berikutnya?",
+    "timestamp": "2025-11-10 09:51:08.820000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6911b5aca167c8ded0e4fe5d",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "user",
+    "message": "berapa pendapatan saya dari bulan agustus sampai bulan oktober",
+    "timestamp": "2025-11-10 09:51:40.126000",
+    "context": {
+      "financial_context": {
+        "total_income": 24304746.0,
+        "total_expense": 9236147.0,
+        "balance": 15068599.0,
+        "transaction_count": 10,
+        "income_by_category": {
+          "Penjualan": 7736195.0,
+          "Lainnya": 2517117.0,
+          "Investasi": 14051434.0
+        },
+        "expense_by_category": {
+          "Gaji": 8191359.0,
+          "Operasional": 371389.0,
+          "Lainnya": 673399.0
+        },
+        "average_income": 2777709.25,
+        "average_expense": 1257645.875,
+        "most_frequent_expense_category": "Operasional",
+        "largest_expense": {
+          "amount": 4899011.0,
+          "category": "Gaji",
+          "date": "2025-08-28T06:37:39.117000"
+        },
+        "period_type": "monthly",
+        "period_label": "dari agustus sampai oktober",
+        "is_period_specific": true
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6911b5aca167c8ded0e4fe5e",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "assistant",
+    "message": "Halo! Tentu, saya akan bantu informasikan pendapatan Anda untuk periode dari bulan Agustus sampai bulan Oktober.\n\nBerdasarkan data keuangan Anda untuk periode tersebut, total pendapatan (pemasukan) Anda adalah sebesar **Rp 24.304.746**.\n\nRincian pemasukan Anda dari Agustus sampai Oktober adalah sebagai berikut:\n*   **Investasi**: **Rp 14.051.434**\n*   **Penjualan**: **Rp 7.736.195**\n*   **Lainnya**: **Rp 2.517.117**\n\nAnda juga memiliki total pengeluaran sebesar **Rp 9.236.147** untuk periode ini, yang menghasilkan saldo positif yang sangat baik yaitu **Rp 15.068.599**. Ini menunjukkan bahwa bisnis Anda menghasilkan keuntungan yang sehat selama tiga bulan ini.\n\nApakah Anda ingin saya membantu menganalisis lebih lanjut tentang struktur pemasukan atau memberikan tips untuk mengelola saldo positif ini agar semakin bermanfaat bagi pertumbuhan UMKM Anda?",
+    "timestamp": "2025-11-10 09:51:40.130000",
+    "context": {
+      "knowledge_used": false
+    }
+  },
+  {
+    "_id": "6911b5c4a167c8ded0e4fe5f",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "user",
+    "message": "boleh",
+    "timestamp": "2025-11-10 09:52:04.196000",
+    "context": {
+      "financial_context": {
+        "total_income": 44443348.0,
+        "total_expense": 30183501.0,
+        "balance": 14259847.0,
+        "transaction_count": 40,
+        "income_by_category": {
+          "Penjualan": 16932651.0,
+          "Lainnya": 6926084.0,
+          "Investasi": 20584613.0
+        },
+        "expense_by_category": {
+          "Operasional": 1859071.0,
+          "Sewa": 7161475.0,
+          "Gaji": 15889706.0,
+          "Marketing": 1323536.0,
+          "Lainnya": 3511122.0,
+          "Bahan Baku": 438591.0
+        },
+        "average_income": 2777709.25,
+        "average_expense": 1257645.875,
+        "most_frequent_expense_category": "Operasional",
+        "largest_expense": {
+          "amount": 4899011.0,
+          "category": "Gaji",
+          "date": "2025-08-28T06:37:39.117000"
+        },
+        "is_period_specific": false
+      },
+      "knowledge_results": []
+    }
+  },
+  {
+    "_id": "6911b5c4a167c8ded0e4fe60",
+    "user_id": "6908884c5baf251fac54312f",
+    "role": "assistant",
+    "message": "Baik, terima kasih! Saya akan bantu menganalisis lebih lanjut tentang struktur pemasukan Anda dan memberikan tips untuk mengelola saldo positif tersebut agar semakin bermanfaat bagi pertumbuhan UMKM Anda.\n\n---\n\n**Analisis Struktur Pemasukan (Agustus - Oktober):**\n\nUntuk periode dari bulan Agustus hingga Oktober, total pemasukan Anda adalah **Rp 24.304.746**. Berikut adalah rincian kontribusi dari setiap kategori pemasukan Anda:\n\n*   **Investasi**: **Rp 14.051.434** (sekitar 57.8% dari total pemasukan)\n*   **Penjualan**: **Rp 7.736.195** (sekitar 31.8% dari total pemasukan)\n*   **Lainnya**: **Rp 2.517.117** (sekitar 10.4% dari total pemasukan)\n\nDari analisis ini, terlihat jelas bahwa **Investasi** menjadi sumber pemasukan utama Anda selama periode ini, menyumbang lebih dari separuh total pendapatan Anda. Ini adalah indikasi yang baik bahwa Anda memiliki sumber pendapatan yang beragam. Namun, penting juga untuk terus memantau dan mengembangkan pendapatan dari **Penjualan** sebagai inti bisnis Anda.\n\n---\n\n**Tips Mengelola Saldo Positif (Rp 15.068.599) untuk Pertumbuhan UMKM Anda:**\n\nSaldo positif sebesar **Rp 15.068.599** adalah pencapaian yang sangat baik dan merupakan modal berharga untuk mengembangkan UMKM Anda. Berikut beberapa tips praktis:\n\n1.  **Prioritaskan Dana Darurat Bisnis:** Sebelum melakukan ekspansi besar, pastikan Anda memiliki dana darurat yang cukup untuk menutupi operasional bisnis minimal 3-6 bulan. Ini akan melindungi UMKM Anda dari gejolak tak terduga.\n2.  **Reinvestasi ke Area Kunci:**\n    *   **Peningkatan Penjualan & Marketing:** Alokasikan sebagian dana untuk strategi pemasaran yang lebih efektif atau pengembangan produk/layanan baru untuk meningkatkan pendapatan dari penjualan.\n    *   **Perbaikan Operasional:** Investasikan pada peralatan yang lebih efisien, upgrade teknologi, atau pelatihan karyawan untuk meningkatkan produktivitas dan mengurangi biaya jangka panjang.\n    *   **Modal Kerja Tambahan:** Gunakan sebagian untuk memastikan ketersediaan bahan baku atau stok barang yang memadai, terutama jika ada peluang peningkatan permintaan.\n3.  **Pertimbangkan Pelunasan Utang (Jika Ada):** Jika Anda memiliki utang dengan bunga tinggi, menggunakan sebagian saldo positif ini untuk melunasi utang dapat mengurangi beban keuangan Anda di masa depan dan meningkatkan profitabilitas.\n4.  **Diversifikasi Investasi (Opsional):** Mengingat investasi adalah sumber pemasukan terbesar Anda, pelajari lebih lanjut opsi diversifikasi investasi lain yang aman dan menguntungkan untuk UMKM, tentu dengan tetap mempertimbangkan profil risiko Anda.\n\nApakah Anda ingin saya membantu menganalisis area mana yang paling cocok untuk reinvestasi atau memberikan tips lebih detail untuk meningkatkan penjualan Anda?",
+    "timestamp": "2025-11-10 09:52:04.200000",
+    "context": {
+      "knowledge_used": false
+    }
+  }
+]
